@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Mono:wght@300;500&display=swap');
-
 /* Change the presentation palette and typography here. */
 .ep { --negro:#101010; --gris-oscuro:#454545; --gris-claro:#ebebeb; --blanco:#fff;
   --titulo:'Roboto',Arial,sans-serif; --mono:'Roboto Mono',monospace;
