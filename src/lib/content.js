@@ -10,7 +10,7 @@ export function safeUrl(value, { local = false, internal = false } = {}) {
   }
 }
 
-const OPTIONAL_TEXT_FIELDS = ['location', 'type', 'role', 'problem', 'concept', 'process', 'result', 'bookCategory', 'badge'];
+const OPTIONAL_TEXT_FIELDS = ['location', 'type', 'role', 'problem', 'concept', 'process', 'result', 'bookCategory', 'badge', 'award'];
 
 export function validateProjects(data) {
   const rows = Array.isArray(data) ? data : data?.projects;
@@ -35,6 +35,14 @@ export function validateProjects(data) {
     }
     if (p.cover && (!safeUrl(p.cover.src, { local: true }) || typeof p.cover.alt !== 'string' || !p.cover.alt.trim())) {
       throw Error(`Portada de ${p.id}: usa una ruta /media/ o HTTPS y un texto alt.`);
+    }
+    if (p.video) {
+      if (!safeUrl(p.video.src, { local: true })) {
+        throw Error(`Video inválido en ${p.id}.`);
+      }
+      if (p.video.poster && !safeUrl(p.video.poster, { local: true })) {
+        throw Error(`Póster de video inválido en ${p.id}.`);
+      }
     }
     if (p.gallery && !Array.isArray(p.gallery)) {
       throw Error(`La galería de ${p.id} debe ser un array.`);

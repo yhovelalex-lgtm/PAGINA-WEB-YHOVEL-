@@ -1,5 +1,399 @@
 [
   {
+    "id": "choquequirao-saruykuy",
+    "title": "SARUYKUY · Lodge-Museum Choquequirao",
+    "category": "Concursos",
+    "bookCategory": "CONCURSO ARCHLAND",
+    "badge": "Concurso Archland",
+    "year": "2025",
+    "location": "Choquequirao, Cusco / Apurímac, Perú",
+    "type": "Concurso internacional Archland · Lodge-Museum",
+    "role": "Modelado BIM, aporte en diseño arquitectónico y renderizado en D5 Render (equipo)",
+    "problem": "Diseñar un lodge-museo integrado al contexto natural, cultural y arqueológico de Choquequirao que ofrezca alojamiento, interpretación patrimonial y contemplación del paisaje andino.",
+    "concept": "Arquitectura en tierra y madera inspirada en la reciprocidad andina (Ayni): pabellones con cerchas modulares sobre andenes de piedra que respetan la topografía y el carácter sagrado del territorio.",
+    "process": "Desarrollo en equipo integrando implantación topográfica en terrazas, modelado arquitectónico en Revit, definición de sistema constructivo en tierra/madera y visualización atmosférica con D5 Render.",
+    "result": "Propuesta completa presentada en 9 láminas de concurso: portada nocturna, planimetría general 1:250, vistas interiores/exteriores, axonométrica constructiva y plataforma mirador.",
+    "description": "Propuesta en equipo para el concurso Archland en Choquequirao. Un lodge-museo de construcción en tierra y estructura modular de madera escalonado sobre andenes de piedra para vincular descanso, memoria incaica y contemplación del paisaje.",
+    "tools": [
+      "Revit",
+      "D5 Render",
+      "AutoCAD",
+      "Modelado BIM"
+    ],
+    "featured": true,
+    "inBook": true,
+    "visual": 0,
+    "demo": false,
+    "status": "published",
+    "cover": {
+      "src": "/media/projects/choquequirao-saruykuy/portada.webp",
+      "alt": "SARUYKUY · Portada nocturna del Lodge-Museum en Choquequirao",
+      "width": 1483,
+      "height": 2100,
+      "srcSet": "/media/projects/choquequirao-saruykuy/variants/portada-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/portada-960w.webp 960w, /media/projects/choquequirao-saruykuy/portada.webp 1483w"
+    },
+    "gallery": [
+      {
+        "src": "/media/projects/choquequirao-saruykuy/portada.webp",
+        "alt": "L-00 · Portada nocturna y planimetría conceptual SARUYKUY",
+        "width": 1483,
+        "height": 2100,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/portada-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/portada-960w.webp 960w, /media/projects/choquequirao-saruykuy/portada.webp 1483w",
+        "group": "Renders y concepto",
+        "sheet": "L-00",
+        "caption": "Portada nocturna del conjunto sobre terrazas de piedra"
+      },
+      {
+        "src": "/media/projects/choquequirao-saruykuy/lamina-01.webp",
+        "alt": "L-01 · SARUYKUY The Hostel-Museum: vista diurna, emplazamiento y lobby",
+        "width": 2100,
+        "height": 1483,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/lamina-01-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/lamina-01-960w.webp 960w, /media/projects/choquequirao-saruykuy/lamina-01.webp 2100w",
+        "group": "Renders y concepto",
+        "sheet": "L-01",
+        "caption": "Vista exterior diurna, esquema de implantación y lobby en madera"
+      },
+      {
+        "src": "/media/projects/choquequirao-saruykuy/lamina-02.webp",
+        "alt": "L-02 · Integración con el paisaje andino y principio de reciprocidad",
+        "width": 2100,
+        "height": 1483,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/lamina-02-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/lamina-02-960w.webp 960w, /media/projects/choquequirao-saruykuy/lamina-02.webp 2100w",
+        "group": "Renders y concepto",
+        "sheet": "L-02",
+        "caption": "Integración panorámica con el entorno montañoso de Choquequirao"
+      },
+      {
+        "src": "/media/projects/choquequirao-saruykuy/lamina-03.webp",
+        "alt": "L-03 · Planimetría general escala 1:250 y cuadro de áreas",
+        "width": 2100,
+        "height": 1483,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/lamina-03-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/lamina-03-960w.webp 960w, /media/projects/choquequirao-saruykuy/lamina-03.webp 2100w",
+        "group": "Planimetría y tectónica",
+        "sheet": "L-03",
+        "caption": "Planimetría general 1:250 con bloques de hospedaje, museo y mirador"
+      },
+      {
+        "src": "/media/projects/choquequirao-saruykuy/lamina-04.webp",
+        "alt": "L-04 · Cuatro vistas espaciales interiores y recorridos exteriores",
+        "width": 2100,
+        "height": 1483,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/lamina-04-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/lamina-04-960w.webp 960w, /media/projects/choquequirao-saruykuy/lamina-04.webp 2100w",
+        "group": "Renders y concepto",
+        "sheet": "L-04",
+        "caption": "Habitaciones, pasarela en tierra/piedra, museo y cocina (D5 Render)"
+      },
+      {
+        "src": "/media/projects/choquequirao-saruykuy/lamina-05.webp",
+        "alt": "L-05 · Dimensión experiencial, sección topográfica y axonométrica",
+        "width": 2100,
+        "height": 1483,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/lamina-05-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/lamina-05-960w.webp 960w, /media/projects/choquequirao-saruykuy/lamina-05.webp 2100w",
+        "group": "Planimetría y tectónica",
+        "sheet": "L-05",
+        "caption": "Vistas aéreas al atardecer, corte escalonado y volumetría"
+      },
+      {
+        "src": "/media/projects/choquequirao-saruykuy/lamina-06.webp",
+        "alt": "L-06 · Características constructivas: estructura modular de madera, andenes y cochas",
+        "width": 2100,
+        "height": 1483,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/lamina-06-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/lamina-06-960w.webp 960w, /media/projects/choquequirao-saruykuy/lamina-06.webp 2100w",
+        "group": "Planimetría y tectónica",
+        "sheet": "L-06",
+        "caption": "Axonométrica explotada de estructura de madera y sistemas ancestrales"
+      },
+      {
+        "src": "/media/projects/choquequirao-saruykuy/lamina-07.webp",
+        "alt": "L-07 · Plataforma mirador: Geometry of Equilibrium",
+        "width": 2100,
+        "height": 1483,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/lamina-07-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/lamina-07-960w.webp 960w, /media/projects/choquequirao-saruykuy/lamina-07.webp 2100w",
+        "group": "Planimetría y tectónica",
+        "sheet": "L-07",
+        "caption": "Mirador en voladizo sobre el valle y análisis geométrico"
+      },
+      {
+        "src": "/media/projects/choquequirao-saruykuy/lamina-08.webp",
+        "alt": "L-08 · Vista de llegada del caminante hacia el lodge-museo",
+        "width": 2100,
+        "height": 1483,
+        "srcSet": "/media/projects/choquequirao-saruykuy/variants/lamina-08-480w.webp 480w, /media/projects/choquequirao-saruykuy/variants/lamina-08-960w.webp 960w, /media/projects/choquequirao-saruykuy/lamina-08.webp 2100w",
+        "group": "Renders y concepto",
+        "sheet": "L-08",
+        "caption": "Aproximación peatonal a través de la flora andina"
+      }
+    ]
+  },
+  {
+    "id": "vivacc-acceso-universal",
+    "title": "VIVACC · Vivienda de Acceso Universal",
+    "category": "Concursos",
+    "bookCategory": "★ 1ER LUGAR · 2025",
+    "badge": "1er Lugar",
+    "award": "1er Lugar · Concurso Construye para Crecer (2025)",
+    "year": "2025",
+    "location": "San Martín de Porres, Lima, Perú",
+    "type": "Concurso Nacional Construye para Crecer · Vivienda inclusiva",
+    "role": "Arquitecto en diseño, modelador y coordinador BIM del proyecto (equipo)",
+    "problem": "Proyectar un prototipo de vivienda urbana en lote de 120 m² (8 × 15 m) que garantice accesibilidad universal integral —motriz, visual y auditiva— con confort bioclimático y viabilidad constructiva.",
+    "concept": "«Dualidad Habitada»: una arquitectura sensorial y libre de barreras que integra celosías de ladrillo, guiado táctil en pisos, muro llorón acústico, mobiliario retráctil accesible y patio interior iluminado.",
+    "process": "Diseño arquitectónico, modelado BIM y coordinación integral en equipo abarcando análisis urbano de San Martín de Porres, aplicación estricta de Norma A.120, simulación energética y planos multidisciplinares (arquitectura, estructuras, sanitarias y eléctricas).",
+    "result": "Ganador del Primer Lugar en el concurso Construye para Crecer, respaldado por 14 láminas técnicas completas y renders exteriores e interiores.",
+    "description": "Proyecto ganador del Primer Lugar en el concurso Construye para Crecer (2025). Prototipo de vivienda de acceso universal en San Martín de Porres, Lima, desarrollado con enfoque sensorial, normativa A.120, estrategias bioclimáticas y coordinación BIM completa.",
+    "tools": [
+      "Revit",
+      "Modelado BIM",
+      "Coordinación",
+      "AutoCAD"
+    ],
+    "featured": true,
+    "inBook": true,
+    "visual": 1,
+    "demo": false,
+    "status": "published",
+    "cover": {
+      "src": "/media/projects/vivacc-acceso-universal/portada.webp",
+      "alt": "VIVACC · Fachada principal del prototipo de vivienda de acceso universal",
+      "width": 2100,
+      "height": 1484,
+      "srcSet": "/media/projects/vivacc-acceso-universal/variants/portada-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/portada-960w.webp 960w, /media/projects/vivacc-acceso-universal/portada.webp 2100w"
+    },
+    "gallery": [
+      {
+        "src": "/media/projects/vivacc-acceso-universal/portada.webp",
+        "alt": "Fachada exterior con celosía de ladrillo e ingreso accesible",
+        "width": 2100,
+        "height": 1484,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/portada-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/portada-960w.webp 960w, /media/projects/vivacc-acceso-universal/portada.webp 2100w",
+        "group": "Vistas y concepto",
+        "sheet": "R-01",
+        "caption": "Vista exterior principal · Prototipo de acceso universal"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/interior-accesible.webp",
+        "alt": "Vista interior accesible de estar y cocina con celosía blanca y patio",
+        "width": 1920,
+        "height": 1080,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/interior-accesible-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/interior-accesible-960w.webp 960w, /media/projects/vivacc-acceso-universal/interior-accesible.webp 1920w",
+        "group": "Vistas y concepto",
+        "sheet": "R-02",
+        "caption": "Interior libre de barreras adaptado para silla de ruedas y patio interior"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-07.webp",
+        "alt": "A-05 · Elevación frontal renderizada con celosías de ladrillo",
+        "width": 2100,
+        "height": 1484,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-07-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-07-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-07.webp 2100w",
+        "group": "Vistas y concepto",
+        "sheet": "A-05",
+        "caption": "Vista frontal completa de la vivienda y vegetación permeable"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-03.webp",
+        "alt": "A-01 · Análisis de sitio en San Martín de Porres",
+        "width": 2100,
+        "height": 1484,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-03-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-03-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-03.webp 2100w",
+        "group": "Arquitectura y accesibilidad",
+        "sheet": "A-01",
+        "caption": "Análisis urbano, climático, de materialidad y vegetación"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-04.webp",
+        "alt": "A-02 · Concepto Dualidad Habitada y percepción sensorial",
+        "width": 2100,
+        "height": 1484,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-04-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-04-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-04.webp 2100w",
+        "group": "Arquitectura y accesibilidad",
+        "sheet": "A-02",
+        "caption": "Esquema conceptual de accesibilidad táctil, visual y auditiva"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-05.webp",
+        "alt": "A-03 · Planta de distribución general 1:50, elevación y cortes",
+        "width": 2100,
+        "height": 1484,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-05-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-05-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-05.webp 2100w",
+        "group": "Arquitectura y accesibilidad",
+        "sheet": "A-03",
+        "caption": "Habitar accesible: planta general, elevación principal y cortes"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-06.webp",
+        "alt": "A-04 · Normativa aplicada en interiores y diseño de mobiliario",
+        "width": 2100,
+        "height": 1484,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-06-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-06-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-06.webp 2100w",
+        "group": "Arquitectura y accesibilidad",
+        "sheet": "A-04",
+        "caption": "Guiado táctil, muro llorón, cocina accesible y mobiliario retráctil"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-08.webp",
+        "alt": "A-06 · Detalles de servicios higiénicos A.120 y dormitorios accesibles",
+        "width": 2100,
+        "height": 1484,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-08-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-08-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-08.webp 2100w",
+        "group": "Arquitectura y accesibilidad",
+        "sheet": "A-06",
+        "caption": "Detalles constructivos de baño accesible y dormitorios"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-09.webp",
+        "alt": "B-01 · Estrategias bioclimáticas y simulación de eficiencia energética",
+        "width": 2100,
+        "height": 1484,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-09-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-09-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-09.webp 2100w",
+        "group": "Bioclimática y ubicación",
+        "sheet": "B-01",
+        "caption": "Control solar, confort térmico y diagrama solar 3D"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-02.webp",
+        "alt": "U-1 · Plano perimétrico, ubicación y localización",
+        "width": 2100,
+        "height": 1486,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-02-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-02-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-02.webp 2100w",
+        "group": "Bioclimática y ubicación",
+        "sheet": "U-1",
+        "caption": "Ubicación normativa y cuadro de áreas (lote 120 m²)"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-13.webp",
+        "alt": "E-03 · Casco estructural 3D y plano de cimentación",
+        "width": 2100,
+        "height": 1485,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-13-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-13-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-13.webp 2100w",
+        "group": "Estructuras y MEP",
+        "sheet": "E-03",
+        "caption": "Volumetría del casco estructural BIM y cimentación"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-14.webp",
+        "alt": "E-04 · Plano de vigas, losas e isometría de aligerado H=20 cm",
+        "width": 2100,
+        "height": 1485,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-14-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-14-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-14.webp 2100w",
+        "group": "Estructuras y MEP",
+        "sheet": "E-04",
+        "caption": "Armado de vigas, columnas y detalle isométrico de losa"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-10.webp",
+        "alt": "IE-01 · Plano de instalaciones eléctricas (alumbrado y tomacorrientes)",
+        "width": 2100,
+        "height": 1485,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-10-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-10-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-10.webp 2100w",
+        "group": "Estructuras y MEP",
+        "sheet": "IE-01",
+        "caption": "Redes de alumbrado y tomacorrientes"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-11.webp",
+        "alt": "IS-01 · Plano de instalaciones sanitarias (agua fría y desagüe)",
+        "width": 2100,
+        "height": 1486,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-11-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-11-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-11.webp 2100w",
+        "group": "Estructuras y MEP",
+        "sheet": "IS-01",
+        "caption": "Distribución de agua fría y red de desagüe"
+      },
+      {
+        "src": "/media/projects/vivacc-acceso-universal/lamina-12.webp",
+        "alt": "IS-02 · Instalaciones sanitarias de drenaje pluvial",
+        "width": 2100,
+        "height": 1485,
+        "srcSet": "/media/projects/vivacc-acceso-universal/variants/lamina-12-480w.webp 480w, /media/projects/vivacc-acceso-universal/variants/lamina-12-960w.webp 960w, /media/projects/vivacc-acceso-universal/lamina-12.webp 2100w",
+        "group": "Estructuras y MEP",
+        "sheet": "IS-02",
+        "caption": "Sistema de evacuación y drenaje pluvial"
+      }
+    ]
+  },
+  {
+    "id": "cap-regional-piura",
+    "title": "SUM · CAP Regional Piura",
+    "category": "Concursos",
+    "bookCategory": "CONCURSO · VIDEO",
+    "badge": "Concurso + Video",
+    "year": "2025",
+    "location": "Av. Grau, Piura, Perú",
+    "type": "Concurso CAP Regional Piura · Sala de Usos Múltiples",
+    "role": "Modelado BIM y coordinación técnica del proyecto (equipo)",
+    "problem": "Diseñar una Sala de Usos Múltiples flexible (202,48 m², aforo 180 personas) para el Colegio de Arquitectos de Piura que optimice costos, cumpla NT A.120/A.130 y responda al calor extremo e inundaciones del norte peruano.",
+    "concept": "«Memoria y Resiliencia en el Eterno Verano»: refugio climático elevado sobre cámara de aire que combina concreto pigmentado en tonos Vicús, cubierta ventilada en zigzag, losa Steel Deck y una fachada activa de celosías de carrizo.",
+    "process": "Modelado y coordinación BIM en equipo definiendo el auditorio divisible con mamparas acústicas móviles, muros oblicuos girados a 30° para ventilación cruzada, detalles constructivos de fachada activa y recorrido virtual.",
+    "result": "Entrega completa compuesta por 4 láminas A1 de concurso, memoria descriptiva técnica de 8 páginas y recorrido arquitectónico en video.",
+    "description": "Propuesta en equipo para la Sala de Usos Múltiples del CAP Regional Piura (Av. Grau). Combina flexibilidad espacial con mamparas acústicas móviles, concreto pigmentado Vicús, losa colaborante Steel Deck y fachada activa de celosías de carrizo frente al clima piurano.",
+    "tools": [
+      "Revit",
+      "Modelado BIM",
+      "Coordinación",
+      "Visualización 3D"
+    ],
+    "featured": true,
+    "inBook": true,
+    "visual": 2,
+    "demo": false,
+    "status": "published",
+    "cover": {
+      "src": "/media/projects/cap-regional-piura/portada.webp",
+      "alt": "SUM CAP Regional Piura · Perspectiva exterior de la fachada activa de carrizo y concreto",
+      "width": 1385,
+      "height": 617,
+      "srcSet": "/media/projects/cap-regional-piura/variants/portada-480w.webp 480w, /media/projects/cap-regional-piura/variants/portada-960w.webp 960w, /media/projects/cap-regional-piura/portada.webp 1385w"
+    },
+    "video": {
+      "src": "/media/projects/cap-regional-piura/recorrido-cap-piura.mp4",
+      "poster": "/media/projects/cap-regional-piura/recorrido-poster.webp",
+      "title": "Recorrido virtual · SUM CAP Regional Piura (1:28 min)"
+    },
+    "gallery": [
+      {
+        "src": "/media/projects/cap-regional-piura/lamina-01.webp",
+        "alt": "L-01 · Memoria y resiliencia en el eterno verano: ubicación, concepto y esquema funcional",
+        "width": 1554,
+        "height": 2200,
+        "srcSet": "/media/projects/cap-regional-piura/variants/lamina-01-480w.webp 480w, /media/projects/cap-regional-piura/variants/lamina-01-960w.webp 960w, /media/projects/cap-regional-piura/lamina-01.webp 1554w",
+        "group": "Láminas de concurso",
+        "sheet": "L-01",
+        "caption": "Ubicación en Piura, partido urbano, colorimetría Vicús y esquema funcional"
+      },
+      {
+        "src": "/media/projects/cap-regional-piura/lamina-02.webp",
+        "alt": "L-02 · Hall de ingreso, versatilidad funcional del SUM y fachada activa",
+        "width": 1554,
+        "height": 2200,
+        "srcSet": "/media/projects/cap-regional-piura/variants/lamina-02-480w.webp 480w, /media/projects/cap-regional-piura/variants/lamina-02-960w.webp 960w, /media/projects/cap-regional-piura/lamina-02.webp 1554w",
+        "group": "Láminas de concurso",
+        "sheet": "L-02",
+        "caption": "Configuración en auditorio, eventos paralelos y renders interiores/exteriores"
+      },
+      {
+        "src": "/media/projects/cap-regional-piura/lamina-03.webp",
+        "alt": "L-03 · Planta principal 1:75, plano de techos, elevación y corte bioclimático B-B",
+        "width": 1554,
+        "height": 2200,
+        "srcSet": "/media/projects/cap-regional-piura/variants/lamina-03-480w.webp 480w, /media/projects/cap-regional-piura/variants/lamina-03-960w.webp 960w, /media/projects/cap-regional-piura/lamina-03.webp 1554w",
+        "group": "Planimetría y constructivo",
+        "sheet": "L-03",
+        "caption": "Planimetría general 1:75 y estrategias bioclimáticas pasivas en corte 1:50"
+      },
+      {
+        "src": "/media/projects/cap-regional-piura/lamina-04.webp",
+        "alt": "L-04 · Axonométrica explotada, fachada activa, Steel Deck y secciones constructivas",
+        "width": 1554,
+        "height": 2200,
+        "srcSet": "/media/projects/cap-regional-piura/variants/lamina-04-480w.webp 480w, /media/projects/cap-regional-piura/variants/lamina-04-960w.webp 960w, /media/projects/cap-regional-piura/lamina-04.webp 1554w",
+        "group": "Planimetría y constructivo",
+        "sheet": "L-04",
+        "caption": "Detalles constructivos de cubierta ventilada, carrizo y losa Steel Deck"
+      }
+    ]
+  },
+  {
     "id": "anka-vivienda-unifamiliar",
     "title": "Vivienda unifamiliar · ANKA Studio",
     "category": "Modelado BIM",
@@ -267,6 +661,202 @@
     ]
   },
   {
+    "id": "vivienda-progresiva-2024",
+    "title": "Vivienda Progresiva · Módulo Base",
+    "category": "Arquitectura",
+    "bookCategory": "MODULACIÓN · 2024",
+    "year": "2024",
+    "location": "Perú",
+    "type": "Propuesta de vivienda progresiva y bioclimática",
+    "role": "Diseño arquitectónico, modulación y documentación bioclimática",
+    "problem": "Plantear un módulo habitacional inicial compacto (27,36 m² en lote de 8 m de frente) capaz de ampliarse ordenadamente en dos etapas manteniendo confort térmico y ventilación natural.",
+    "concept": "Sistema de modulación basado en la teoría de los poli-cubos que organiza el núcleo húmedo y los ambientes para adicionar módulos conforme crece la familia.",
+    "process": "Desarrollo planimétrico del módulo base (A-01) y análisis bioclimático en corte y planta de la segunda etapa (B-02) incorporando ventilación cruzada, cubierta inclinada, bambú y muros termo-aislantes.",
+    "result": "Láminas técnicas de modulación progresiva y estrategias bioclimáticas pasivas.",
+    "description": "Propuesta de vivienda progresiva (2024) con módulo base de 27,36 m² en frente de 8 m, estructurada mediante poli-cubos para crecer en dos etapas y acondicionada con ventilación pasiva, cubierta inclinada y revestimiento de bambú.",
+    "tools": [
+      "Revit",
+      "AutoCAD",
+      "Diseño bioclimático"
+    ],
+    "inBook": true,
+    "visual": 0,
+    "demo": false,
+    "status": "published",
+    "cover": {
+      "src": "/media/projects/vivienda-progresiva-2024/diseno-bioclimatico-b02.webp",
+      "alt": "B-02 · Corte bioclimático de la vivienda progresiva en segunda etapa",
+      "width": 2100,
+      "height": 1486,
+      "srcSet": "/media/projects/vivienda-progresiva-2024/variants/diseno-bioclimatico-b02-480w.webp 480w, /media/projects/vivienda-progresiva-2024/variants/diseno-bioclimatico-b02-960w.webp 960w, /media/projects/vivienda-progresiva-2024/diseno-bioclimatico-b02.webp 2100w"
+    },
+    "gallery": [
+      {
+        "src": "/media/projects/vivienda-progresiva-2024/modulo-base-a01.webp",
+        "alt": "A-01 · Planta de módulo base 27,36 m², elevación frontal y sistema de poli-cubos",
+        "width": 2100,
+        "height": 1485,
+        "srcSet": "/media/projects/vivienda-progresiva-2024/variants/modulo-base-a01-480w.webp 480w, /media/projects/vivienda-progresiva-2024/variants/modulo-base-a01-960w.webp 960w, /media/projects/vivienda-progresiva-2024/modulo-base-a01.webp 2100w",
+        "group": "Arquitectura",
+        "sheet": "A-01",
+        "caption": "Módulo base 27,36 m² (Esc. 1:75), elevación 1:50 e isometría por etapas"
+      },
+      {
+        "src": "/media/projects/vivienda-progresiva-2024/diseno-bioclimatico-b02.webp",
+        "alt": "B-02 · Diseño bioclimático: ventilación pasiva, densidad del aire y bambú",
+        "width": 2100,
+        "height": 1486,
+        "srcSet": "/media/projects/vivienda-progresiva-2024/variants/diseno-bioclimatico-b02-480w.webp 480w, /media/projects/vivienda-progresiva-2024/variants/diseno-bioclimatico-b02-960w.webp 960w, /media/projects/vivienda-progresiva-2024/diseno-bioclimatico-b02.webp 2100w",
+        "group": "Bioclimática",
+        "sheet": "B-02",
+        "caption": "Estrategias de ventilación cruzada, cubierta inclinada y muros termo-aislantes"
+      }
+    ]
+  },
+  {
+    "id": "parque-del-agua-lurin",
+    "title": "Parque del Agua en Lurín",
+    "category": "Modelado BIM",
+    "bookCategory": "PLANIMETRÍA BIM · 2024",
+    "year": "2024",
+    "location": "Lurín, Lima, Perú",
+    "type": "Colaboración académica · Planimetría arquitectónica y estructural",
+    "role": "Colaboración en modelado BIM y desarrollo de planimetría arquitectónica y estructural",
+    "problem": "Resolver y documentar técnicamente un equipamiento recreativo de geometría radial curva con espejos de agua, pabellones acristalados y ejes estructurales curvos.",
+    "concept": "Organización radial articulada por ejes peatonales que enlazan plazas de agua, restaurante, cafetería, zona de servicios, administración y SUM en volúmenes curvos ligeros.",
+    "process": "Modelado BIM y producción de planimetría arquitectónica por zonas (plantas, elevaciones, cortes e isometrías) junto a planos estructurales de zapatas y sistema de vigas sobre grillas radiales.",
+    "result": "Juego de 11 láminas técnicas limpias entre arquitectura (A-101 a A-109) y estructuras (E-01 y E-02).",
+    "description": "Colaboración en el modelado BIM y desarrollo de planimetría arquitectónica y estructural del Parque del Agua en Lurín, Lima (2024). Destaca por la resolución de grillas radiales curvas, pabellones acristalados e isometrías de cimentación y vigas.",
+    "tools": [
+      "Revit",
+      "Modelado BIM",
+      "Documentación técnica"
+    ],
+    "inBook": true,
+    "visual": 3,
+    "demo": false,
+    "status": "published",
+    "cover": {
+      "src": "/media/projects/parque-del-agua-lurin/planta-general-a101.webp",
+      "alt": "A-101 · Planta de distribución general del Parque del Agua en Lurín",
+      "width": 1914,
+      "height": 1494,
+      "srcSet": "/media/projects/parque-del-agua-lurin/variants/planta-general-a101-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/planta-general-a101-960w.webp 960w, /media/projects/parque-del-agua-lurin/planta-general-a101.webp 1914w"
+    },
+    "gallery": [
+      {
+        "src": "/media/projects/parque-del-agua-lurin/planta-general-a101.webp",
+        "alt": "A-101 · Planta de distribución del primer nivel (Esc. 1:300)",
+        "width": 1914,
+        "height": 1494,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/planta-general-a101-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/planta-general-a101-960w.webp 960w, /media/projects/parque-del-agua-lurin/planta-general-a101.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-101",
+        "caption": "Planta general del conjunto con espejos de agua y recorridos"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/plot-plan-a102.webp",
+        "alt": "A-102 · Plot plan de cubiertas e integración paisajística",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/plot-plan-a102-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/plot-plan-a102-960w.webp 960w, /media/projects/parque-del-agua-lurin/plot-plan-a102.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-102",
+        "caption": "Planta de techos y tratamiento de áreas verdes"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/cortes-generales-a103.webp",
+        "alt": "A-103 · Cortes generales longitudinales y transversales",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/cortes-generales-a103-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/cortes-generales-a103-960w.webp 960w, /media/projects/parque-del-agua-lurin/cortes-generales-a103.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-103",
+        "caption": "Secciones generales del conjunto y cubiertas curvas"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/elevaciones-a104.webp",
+        "alt": "A-104 · Elevaciones principal y secundaria del conjunto",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/elevaciones-a104-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/elevaciones-a104-960w.webp 960w, /media/projects/parque-del-agua-lurin/elevaciones-a104.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-104",
+        "caption": "Alzados exteriores y relación con el entorno"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/zona-servicios-a105.webp",
+        "alt": "A-105 · Zona de servicios: planta radial, cortes e isometría",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/zona-servicios-a105-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/zona-servicios-a105-960w.webp 960w, /media/projects/parque-del-agua-lurin/zona-servicios-a105.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-105",
+        "caption": "Desarrollo de bloque curvo de servicios"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/zona-restaurante-a106.webp",
+        "alt": "A-106 · Zona de restaurante: planta, elevación acristalada, cortes e isometría",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/zona-restaurante-a106-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/zona-restaurante-a106-960w.webp 960w, /media/projects/parque-del-agua-lurin/zona-restaurante-a106.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-106",
+        "caption": "Pabellón curvo de comedor con fachada vidriada e isometría"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/zona-cafeteria-a107.webp",
+        "alt": "A-107 · Zona de cafetería: planta, elevación, cortes e isometría",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/zona-cafeteria-a107-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/zona-cafeteria-a107-960w.webp 960w, /media/projects/parque-del-agua-lurin/zona-cafeteria-a107.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-107",
+        "caption": "Bloque de cafetería junto a espejos de agua"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/zona-administrativa-a108.webp",
+        "alt": "A-108 · Zona administrativa: planta, cortes e isometría",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/zona-administrativa-a108-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/zona-administrativa-a108-960w.webp 960w, /media/projects/parque-del-agua-lurin/zona-administrativa-a108.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-108",
+        "caption": "Pabellón administrativo de geometría radial"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/zona-sum-a109.webp",
+        "alt": "A-109 · Zona SUM / eventos: planta curva, cortes e isometría",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/zona-sum-a109-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/zona-sum-a109-960w.webp 960w, /media/projects/parque-del-agua-lurin/zona-sum-a109.webp 1914w",
+        "group": "Arquitectura",
+        "sheet": "A-109",
+        "caption": "Salón de usos múltiples en arco con cubierta ligera"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/zapatas-radiales-e01.webp",
+        "alt": "E-01 · Plano estructural de zapatas sobre grillas radiales e isometría",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/zapatas-radiales-e01-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/zapatas-radiales-e01-960w.webp 960w, /media/projects/parque-del-agua-lurin/zapatas-radiales-e01.webp 1914w",
+        "group": "Estructuras",
+        "sheet": "E-01",
+        "caption": "Planta de zapatas radiales, corte estructural e isometría 3D"
+      },
+      {
+        "src": "/media/projects/parque-del-agua-lurin/vigas-radiales-e02.webp",
+        "alt": "E-02 · Sistema estructural de vigas curvas, detalles e isometría",
+        "width": 1914,
+        "height": 1493,
+        "srcSet": "/media/projects/parque-del-agua-lurin/variants/vigas-radiales-e02-480w.webp 480w, /media/projects/parque-del-agua-lurin/variants/vigas-radiales-e02-960w.webp 960w, /media/projects/parque-del-agua-lurin/vigas-radiales-e02.webp 1914w",
+        "group": "Estructuras",
+        "sheet": "E-02",
+        "caption": "Planta de vigas radiales, cuadros de acero e isometría estructural"
+      }
+    ]
+  },
+  {
     "id": "modul-ai",
     "title": "MODUL-AI",
     "category": "Experiencias digitales",
@@ -317,6 +907,39 @@
     "gallery": []
   },
   {
+    "id": "proyecto-en-estudio",
+    "title": "Proyecto en estudio · Experiencia inmersiva",
+    "category": "Exploración visual",
+    "bookCategory": "EN DESARROLLO",
+    "badge": "En desarrollo",
+    "year": "2026",
+    "type": "Prototipo editorial · En desarrollo",
+    "role": "Diseño de experiencia y desarrollo front-end",
+    "problem": "Explorar un formato cinematográfico propio para presentar futuros proyectos arquitectónicos en la web.",
+    "concept": "Recorrido visual en tono oscuro con iluminación cálida, acercamientos vinculados al desplazamiento y galería interactiva.",
+    "process": "Maquetación en HTML, CSS y JavaScript utilizando de forma provisional las láminas del ejercicio ANKA Studio.",
+    "result": "Prototipo navegable en línea listo para recibir el material definitivo del próximo proyecto.",
+    "description": "Prototipo de presentación cinematográfica para un proyecto aún por definir. Utiliza temporalmente la vista interior y planos del ejercicio ANKA Studio, con acercamientos al hacer scroll, luz ámbar y una galería interactiva. Las imágenes representan el ejercicio ANKA y sirven como referencia provisional.",
+    "tools": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "inBook": true,
+    "status": "published",
+    "demo": true,
+    "visual": 1,
+    "url": "/proyectos/en-estudio/",
+    "cover": {
+      "src": "/media/projects/anka-vivienda-unifamiliar/portada-cocina.webp",
+      "alt": "A-108 · Vista interior de la cocina de la vivienda unifamiliar",
+      "width": 1901,
+      "height": 1069,
+      "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/portada-cocina-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/portada-cocina-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/portada-cocina.webp 1901w"
+    },
+    "gallery": []
+  },
+  {
     "id": "habitar-futuro",
     "title": "Habitar el futuro",
     "category": "Arquitectura",
@@ -352,39 +975,6 @@
     "demo": true,
     "status": "published",
     "cover": null,
-    "gallery": []
-  },
-  {
-    "id": "proyecto-en-estudio",
-    "title": "Proyecto en estudio · Experiencia inmersiva",
-    "category": "Exploración visual",
-    "bookCategory": "EN DESARROLLO",
-    "badge": "En desarrollo",
-    "year": "2026",
-    "type": "Prototipo editorial · En desarrollo",
-    "role": "Diseño de experiencia y desarrollo front-end",
-    "problem": "Explorar un formato cinematográfico propio para presentar futuros proyectos arquitectónicos en la web.",
-    "concept": "Recorrido visual en tono oscuro con iluminación cálida, acercamientos vinculados al desplazamiento y galería interactiva.",
-    "process": "Maquetación en HTML, CSS y JavaScript utilizando de forma provisional las láminas del ejercicio ANKA Studio.",
-    "result": "Prototipo navegable en línea listo para recibir el material definitivo del próximo proyecto.",
-    "description": "Prototipo de presentación cinematográfica para un proyecto aún por definir. Utiliza temporalmente la vista interior y planos del ejercicio ANKA Studio, con acercamientos al hacer scroll, luz ámbar y una galería interactiva. Las imágenes representan el ejercicio ANKA y sirven como referencia provisional.",
-    "tools": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "inBook": true,
-    "status": "published",
-    "demo": true,
-    "visual": 1,
-    "url": "/proyectos/en-estudio/",
-    "cover": {
-      "src": "/media/projects/anka-vivienda-unifamiliar/portada-cocina.webp",
-      "alt": "A-108 · Vista interior de la cocina de la vivienda unifamiliar",
-      "width": 1901,
-      "height": 1069,
-      "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/portada-cocina-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/portada-cocina-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/portada-cocina.webp 1901w"
-    },
     "gallery": []
   }
 ]

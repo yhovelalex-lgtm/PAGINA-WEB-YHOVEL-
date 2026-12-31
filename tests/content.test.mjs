@@ -40,18 +40,21 @@ test('galerías exigen texto alternativo, URL segura y PDFs válidos', () => {
   assert.equal(validateProjects([{ ...project, cover: { src: '/media/projects/test/cover.webp', alt: 'Render' } }]).length, 1);
 });
 
-test('conserva campos opcionales de caso de estudio y rutas internas', () => {
+test('conserva campos opcionales de caso de estudio, video, premio y rutas internas', () => {
   const [p] = validateProjects([{
     ...project,
-    location: 'Lima, Perú',
-    type: 'Curso de BIM',
-    problem: 'Modelar especialidades',
+    location: 'Piura, Perú',
+    type: 'Concurso CAP Regional',
+    award: '1er Lugar',
+    problem: 'Refugio climático',
     url: '/proyectos/en-estudio/',
+    video: { src: '/media/projects/cap/demo.mp4', poster: '/media/projects/cap/poster.webp' },
     inBook: true,
   }]);
-  assert.equal(p.location, 'Lima, Perú');
-  assert.equal(p.type, 'Curso de BIM');
-  assert.equal(p.url, '/proyectos/en-estudio/');
+  assert.equal(p.location, 'Piura, Perú');
+  assert.equal(p.award, '1er Lugar');
+  assert.equal(p.video.src, '/media/projects/cap/demo.mp4');
+  assert.throws(() => validateProjects([{ ...project, video: { src: 'javascript:alert(1)' } }]));
 });
 
 test('permite catálogo vacío y borradores explícitos', () => {

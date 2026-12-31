@@ -23,6 +23,12 @@ try {
         throw Error(`Falta el PDF ${image.pdf}`);
       }
     }
+    if (project.video?.src?.startsWith('/media/') && !fs.existsSync(path.join('public', project.video.src))) {
+      throw Error(`Falta el video ${project.video.src}`);
+    }
+    if (project.video?.poster?.startsWith('/media/') && !fs.existsSync(path.join('public', project.video.poster))) {
+      throw Error(`Falta el póster ${project.video.poster}`);
+    }
   }
   console.log(`Contenido válido: ${projects.length} proyectos (${projects.filter(p => p.status === 'published').length} visibles), ${apps.length} aplicaciones.`);
 } catch (e) {
