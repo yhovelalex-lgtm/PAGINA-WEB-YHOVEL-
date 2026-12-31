@@ -542,31 +542,35 @@ export async function renderPageCanvas(pageSpec, side, pageNumber, hoveredIndex 
   }
 
   if (pageSpec.kind === 'feature-cover') {
-    // High-impact dramatic architectural monograph hero (Choquequirao moonlit poster!)
-    const imgH = 980;
-    drawFittedImage(ctx, singleImg, 40, 40, LOGICAL_WIDTH - 80, imgH, 'cover', '', 0.42);
+    // High-impact dramatic architectural monograph hero (Choquequirao moonlit poster)
+    const imgW = 820;
+    const imgH = 954;
+    const imgX = Math.round((LOGICAL_WIDTH - imgW) / 2);
+    const imgY = 42;
+    drawFittedImage(ctx, singleImg, imgX, imgY, imgW, imgH, 'cover', '', 0.06);
 
-    const shade = ctx.createLinearGradient(0, 40 + imgH - 190, 0, 40 + imgH);
+    const shade = ctx.createLinearGradient(0, imgY + imgH - 170, 0, imgY + imgH);
     shade.addColorStop(0, 'rgba(0,0,0,0)');
     shade.addColorStop(1, 'rgba(8,10,14,0.78)');
     ctx.fillStyle = shade;
-    ctx.fillRect(40, 40 + imgH - 190, LOGICAL_WIDTH - 80, 190);
+    ctx.fillRect(imgX, imgY + imgH - 170, imgW, 170);
 
+    ctx.textBaseline = 'top';
     ctx.fillStyle = '#F3F2EE';
     ctx.font = `600 18px ${MONO}`;
-    ctx.fillText(`[${pageSpec.number}]  ${pageSpec.category}`, 70, 40 + imgH - 58);
+    ctx.fillText(`[${pageSpec.number}]  ${pageSpec.category}`, imgX + 28, imgY + imgH - 44);
 
     ctx.fillStyle = INK;
-    ctx.font = `700 41px ${SANS}`;
-    ctx.fillText(pageSpec.title, 54, 1046);
+    ctx.font = `700 40px ${SANS}`;
+    ctx.fillText(pageSpec.title, pad, imgY + imgH + 30);
 
     ctx.fillStyle = ACCENT;
-    ctx.font = `500 20px ${MONO}`;
-    ctx.fillText(pageSpec.subtitle, 54, 1104);
+    ctx.font = `500 19.5px ${MONO}`;
+    ctx.fillText(pageSpec.subtitle, pad, imgY + imgH + 84);
 
     ctx.fillStyle = INK;
     ctx.font = `400 22px ${BODY}`;
-    wrapText(ctx, pageSpec.caption, 54, 1142, LOGICAL_WIDTH - 108, 30, 2);
+    wrapText(ctx, pageSpec.caption, pad, imgY + imgH + 118, contentW, 30, 2);
 
     drawRunningFooter(ctx, 'PROYECTO PORTADA · MONOGRAFÍA VOL. 01', pageLabel);
     ctx.restore();
