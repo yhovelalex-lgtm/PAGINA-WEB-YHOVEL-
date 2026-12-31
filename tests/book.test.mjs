@@ -17,6 +17,8 @@ test('construye el libro editorial con ANKA, herramientas y proyecto en estudio'
   assert.ok(indexEntries.some(e => e.category === 'EN DESARROLLO'));
 });
 
+import { parseProjectSlug } from '../src/hooks/useProjectDetail.js';
+
 test('agregar un proyecto nuevo en projects.json lo añade automáticamente al libro', () => {
   const extra = {
     id: 'centro-cultural-puno',
@@ -36,4 +38,10 @@ test('agregar un proyecto nuevo en projects.json lo añade automáticamente al l
   const next = buildBookData([...projects, extra], site);
   assert.equal(next.spreads.length, base.spreads.length + 1);
   assert.ok(next.indexEntries.some(e => e.projectId === 'centro-cultural-puno'));
+});
+
+test('parseProjectSlug resuelve /proyectos/<slug>, ?proyecto= e ignora en-estudio', () => {
+  assert.equal(parseProjectSlug('/proyectos/anka-vivienda-unifamiliar', ''), 'anka-vivienda-unifamiliar');
+  assert.equal(parseProjectSlug('/', '?proyecto=modul-ai'), 'modul-ai');
+  assert.equal(parseProjectSlug('/proyectos/en-estudio/', ''), null);
 });
