@@ -136,10 +136,10 @@ export default function PortfolioPresentation({ projects, onOpen }) {
                   type="button"
                   className="lb-static-book"
                   onClick={() => enter(0)}
-                  aria-label="Abrir libro de portafolio"
                 >
                   <small>YA® · ARQUITECTURA × BIM</small>
                   <strong>Portafolio<span>.</span></strong>
+                  <span className="lb-sr-only"> — Abrir libro interactivo</span>
                   <div className="lb-static-stamp">
                     <span>{CONFIG.name} {CONFIG.surname}</span>
                     <span>REVIT · DYNAMO · BIM</span>

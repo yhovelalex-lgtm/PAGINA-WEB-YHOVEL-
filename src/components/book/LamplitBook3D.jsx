@@ -444,9 +444,9 @@ export default function LamplitBook3D({
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(container.clientWidth || 960, container.clientHeight || 540);
     renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.shadowMap.type = THREE.PCFShadowMap;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.12;
+    renderer.toneMappingExposure = 1.15;
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     container.innerHTML = '';
     container.appendChild(renderer.domElement);
@@ -459,33 +459,33 @@ export default function LamplitBook3D({
 
     const scene = new THREE.Scene();
     scene.background = new THREE.Color('#060708');
-    scene.fog = new THREE.FogExp2('#060708', 0.048);
+    scene.fog = new THREE.FogExp2('#060708', 0.045);
 
     const width = container.clientWidth || 960;
     const height = container.clientHeight || 540;
     const camera = new THREE.PerspectiveCamera(34, width / height, 0.1, 40);
 
     // Lighting — iconic Lamplit overhead pool of warm-neutral studio light
-    const hemi = new THREE.HemisphereLight('#EAE7DF', '#0A0B0D', 0.42);
+    const hemi = new THREE.HemisphereLight('#ECE9E1', '#0A0B0D', 0.46);
     scene.add(hemi);
 
-    const keySpot = new THREE.SpotLight('#FFF3E2', 52, 22, Math.PI * 0.34, 0.72, 1.35);
+    const keySpot = new THREE.SpotLight('#FFF4E4', 56, 22, Math.PI * 0.35, 0.72, 1.32);
     keySpot.position.set(0.35, 7.6, 1.1);
     keySpot.target.position.set(0, 0, 0);
     keySpot.castShadow = true;
     keySpot.shadow.mapSize.set(2048, 2048);
     keySpot.shadow.camera.near = 2;
     keySpot.shadow.camera.far = 16;
-    keySpot.shadow.bias = -0.0005;
-    keySpot.shadow.radius = 4;
+    keySpot.shadow.bias = -0.0004;
+    keySpot.shadow.radius = 3.5;
     scene.add(keySpot);
     scene.add(keySpot.target);
 
-    const rimLight = new THREE.DirectionalLight('#B8D0F0', 0.72);
+    const rimLight = new THREE.DirectionalLight('#BDD4F2', 0.75);
     rimLight.position.set(-4.8, 4.4, -3.2);
     scene.add(rimLight);
 
-    const fillLight = new THREE.PointLight('#F5E6D3', 4.5, 14, 1.6);
+    const fillLight = new THREE.PointLight('#F5E6D3', 4.8, 14, 1.6);
     fillLight.position.set(2.4, 3.2, 3.6);
     scene.add(fillLight);
 
@@ -513,8 +513,8 @@ export default function LamplitBook3D({
 
     const clothMat = new THREE.MeshStandardMaterial({
       color: '#17181C',
-      roughness: 0.78,
-      metalness: 0.06,
+      roughness: 0.76,
+      metalness: 0.08,
     });
     const pageEdgeTex = createPageEdgeTexture();
     const pageEdgeMat = new THREE.MeshStandardMaterial({
@@ -530,17 +530,23 @@ export default function LamplitBook3D({
     backBoard.receiveShadow = true;
     bookGroup.add(backBoard);
 
-    // Spine curved cap
-    const spine = new THREE.Mesh(
-      new THREE.CylinderGeometry(BT / 2 + CT, BT / 2 + CT, CH, 20, 1, false, 0, Math.PI),
-      clothMat
-    );
-    spine.rotation.x = Math.PI / 2;
-    spine.rotation.z = Math.PI / 2;
-    spine.position.set(0, CT + BT / 2, 0);
+    // Sleek hardcover spine hinge running front-to-back along Z beneath the gutter
+    const spine = new THREE.Mesh(new THREE.BoxGeometry(CT * 1.6, CT * 0.96, CH), clothMat);
+    spine.position.set(0, CT * 0.48, 0);
     spine.castShadow = true;
     spine.receiveShadow = true;
     bookGroup.add(spine);
+
+    // Closed-book vertical spine cap (visible only while book is closed, retracts cleanly as cover opens)
+    const closedSpineCap = new THREE.Mesh(
+      new THREE.CylinderGeometry(BT / 2 + CT, BT / 2 + CT, CH, 20, 1, false, Math.PI, Math.PI),
+      clothMat
+    );
+    closedSpineCap.rotation.x = Math.PI / 2;
+    closedSpineCap.position.set(0, CT + BT / 2, 0);
+    closedSpineCap.castShadow = true;
+    closedSpineCap.receiveShadow = true;
+    bookGroup.add(closedSpineCap);
 
     // Cover textures
     const coverCanvas = renderCoverCanvas(site);
@@ -551,6 +557,7 @@ export default function LamplitBook3D({
     const insideCoverCanvas = renderInsideCoverCanvas(site);
     const insideCoverTex = new THREE.CanvasTexture(insideCoverCanvas);
     insideCoverTex.colorSpace = THREE.SRGBColorSpace;
+    insideCoverTex.flipY = false;
     insideCoverTex.anisotropy = 8;
 
     // Front cover hinged around spine (x = 0)
@@ -673,14 +680,14 @@ export default function LamplitBook3D({
     function syncStacks(displayIdx, hoveredEntry = -1) {
       const total = Math.max(1, stateRef.current.spreads.length);
       const ratio = total <= 1 ? 0.5 : displayIdx / (total - 1);
-      const leftH = Math.max(0.016, BT * (0.08 + ratio * 0.84));
-      const rightH = Math.max(0.016, BT - leftH + 0.02);
+      const leftH = Math.max(0.036, BT * (0.16 + ratio * 0.72));
+      const rightH = Math.max(0.036, BT - leftH + 0.04);
 
       leftStack.scale.y = leftH;
-      leftStack.position.set(-PW / 2 - 0.01, CT + leftH / 2, 0);
+      leftStack.position.set(-PW / 2 - 0.012, CT + leftH / 2 + 0.004, 0);
 
       rightStack.scale.y = rightH;
-      rightStack.position.set(PW / 2 + 0.01, CT + rightH / 2, 0);
+      rightStack.position.set(PW / 2 + 0.012, CT + rightH / 2 + 0.004, 0);
 
       leftPageMat.map = getSpreadTexture(displayIdx, 'left', hoveredEntry);
       leftPageMat.needsUpdate = true;
@@ -869,26 +876,28 @@ export default function LamplitBook3D({
 
     // Main animation loop
     let rafId = 0;
-    const clock = new THREE.Clock();
+    let lastTime = performance.now();
 
-    function animate() {
+    function animate(now = performance.now()) {
       rafId = requestAnimationFrame(animate);
       const st = stateRef.current;
+      const dt = Math.min(Math.max((now - lastTime) / 1000, 0.001), 0.05);
+      lastTime = now;
       if (!st.visible) return;
 
-      const dt = Math.min(clock.getDelta(), 0.05);
       const isReader = st.mode === 'reader';
 
       // Smooth cover opening (0 -> 1 in reader mode, stays 0 in preview)
       const targetCover = isReader ? 1 : 0;
-      st.coverOpen += (targetCover - st.coverOpen) * Math.min(1, dt * 4.2);
+      st.coverOpen += (targetCover - st.coverOpen) * Math.min(1, dt * 4.5);
       const easeCover = st.coverOpen < 0.5
         ? 2 * st.coverOpen * st.coverOpen
         : 1 - Math.pow(-2 * st.coverOpen + 2, 2) / 2;
 
       frontCoverPivot.rotation.z = easeCover * Math.PI;
-      frontCoverPivot.position.y = CT + BT * (1 - easeCover * 0.88);
-      leftStack.visible = easeCover > 0.12;
+      frontCoverPivot.position.y = CT + BT * (1 - easeCover);
+      leftStack.visible = easeCover > 0.35;
+      closedSpineCap.visible = easeCover < 0.25;
 
       // Book placement & camera push-in choreography
       if (!isReader) {
