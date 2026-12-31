@@ -412,7 +412,7 @@ export default function LamplitBook3D({
           from,
           to,
           dir,
-          speed: steps > 1 ? 3.2 : 1.75,
+          speed: steps > 1 ? 5.4 : 2.1,
         });
       }
     }
@@ -887,17 +887,18 @@ export default function LamplitBook3D({
 
       const isReader = st.mode === 'reader';
 
-      // Smooth cover opening (0 -> 1 in reader mode, stays 0 in preview)
-      const targetCover = isReader ? 1 : 0;
-      st.coverOpen += (targetCover - st.coverOpen) * Math.min(1, dt * 4.5);
-      const easeCover = st.coverOpen < 0.5
-        ? 2 * st.coverOpen * st.coverOpen
-        : 1 - Math.pow(-2 * st.coverOpen + 2, 2) / 2;
+      // Deterministic smooth cover opening (0 -> 1 in ~0.68s with cubic ease-out)
+      if (isReader) {
+        st.coverOpen = Math.min(1, st.coverOpen + dt * 1.48);
+      } else {
+        st.coverOpen = Math.max(0, st.coverOpen - dt * 1.8);
+      }
+      const easeCover = st.coverOpen >= 0.999 ? 1 : 1 - Math.pow(1 - st.coverOpen, 3);
 
       frontCoverPivot.rotation.z = easeCover * Math.PI;
       frontCoverPivot.position.y = CT + BT * (1 - easeCover);
-      leftStack.visible = easeCover > 0.35;
-      closedSpineCap.visible = easeCover < 0.25;
+      leftStack.visible = easeCover > 0.72;
+      closedSpineCap.visible = easeCover < 0.2;
 
       // Book placement & camera push-in choreography
       if (!isReader) {
