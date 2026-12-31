@@ -45,7 +45,7 @@
     "layout": "a",
     "title": "Proyecto_01",
     "subtitle": "Vivienda unifamiliar",
-    "description": "Modelé y documenté en BIM una vivienda del curso de ANKA Studio en Puno. La vista interior y los dibujos se leen como partes del mismo proyecto.",
+    "description": "Modelé y documenté en BIM todas las especialidades de una vivienda del curso de ANKA Studio en Lima (95% Revit desde planos CAD).",
     "details": [],
     "images": [
       "cover",
@@ -80,7 +80,7 @@
     "subtitle": "Del modelo al plano",
     "description": "Una misma vivienda se puede leer a tres escalas: el conjunto, el ambiente y su detalle constructivo.",
     "details": [
-      "Puno, Perú",
+      "Lima, Perú",
       "Revit · 2024–2025"
     ],
     "images": [
@@ -192,7 +192,7 @@
         "Periodo"
       ],
       [
-        "Puno, Perú",
+        "Lima, Perú",
         "BIM · Revit",
         "2024–2025"
       ]

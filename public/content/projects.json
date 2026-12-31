@@ -3,14 +3,22 @@
     "id": "anka-vivienda-unifamiliar",
     "title": "Vivienda unifamiliar · ANKA Studio",
     "category": "Modelado BIM",
+    "bookCategory": "MODELADO BIM",
     "year": "2024–2025",
-    "description": "Ejercicio del curso de ANKA Studio en Puno, Perú. Mi trabajo fue modelar y documentar la vivienda en BIM. En arquitectura, la planta y el corte muestran cómo se organizan los ambientes y los niveles. El detalle de cocina conecta el modelo con la vista interior de portada. En estructuras, las vistas de cimentación, losa y zapatas se complementan con secciones, isometrías y metrados. En la etapa MEP documenté las redes de agua y desagüe, la cisterna y el tanque elevado, así como el alumbrado, los tomacorrientes y el tablero general.",
+    "location": "Lima, Perú",
+    "type": "Curso de BIM · Vivienda unifamiliar",
+    "role": "Modelado y documentación multidisciplinar BIM",
+    "problem": "Desarrollar de forma integral una vivienda unifamiliar en entorno BIM, trasladando los planos base de CAD a un modelo coordinado de todas las especialidades.",
+    "concept": "Dominar el modelado multidisciplinar completo —arquitectura, estructuras e instalaciones sanitarias y eléctricas— en un único modelo coherente.",
+    "process": "Migración desde planos CAD hacia Revit (trabajado en un 95% en Revit), desarrollando plantas, cortes, detalles constructivos de cocina, cimentación, losas, zapatas, redes sanitarias, redes eléctricas e isometrías con metrados.",
+    "result": "Conjunto documentado de 22 láminas gráficas (arquitectura, estructuras, instalaciones sanitarias y eléctricas) y 15 planos MEP en PDF.",
+    "description": "Ejercicio del curso de BIM de ANKA Studio en Lima, Perú. Mi trabajo fue modelar y documentar todas las especialidades de la vivienda pasando de CAD a Revit (95% Revit). En arquitectura, la planta y el corte muestran cómo se organizan los ambientes y los niveles, y el detalle de cocina conecta el modelo con la vista interior de portada. En estructuras, las vistas de cimentación, losa y zapatas se complementan con secciones, isometrías y metrados. En la etapa MEP documenté las redes de agua y desagüe, la cisterna y el tanque elevado, así como el alumbrado, los tomacorrientes y el tablero general.",
     "tools": [
-      "Revit",
+      "Revit (95%)",
+      "AutoCAD (base)",
       "Modelado BIM",
       "Documentación técnica"
     ],
-    "location": "Puno, Perú",
     "bookSheets": [
       "A-101",
       "A-103",
@@ -18,12 +26,17 @@
       "IS104",
       "IE102"
     ],
+    "featured": true,
+    "inBook": true,
     "visual": 1,
     "demo": false,
     "status": "published",
     "cover": {
       "src": "/media/projects/anka-vivienda-unifamiliar/portada-cocina.webp",
-      "alt": "A-108 · Vista interior de la cocina de la vivienda unifamiliar"
+      "alt": "A-108 · Vista interior de la cocina de la vivienda unifamiliar",
+      "width": 1901,
+      "height": 1069,
+      "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/portada-cocina-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/portada-cocina-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/portada-cocina.webp 1901w"
     },
     "gallery": [
       {
@@ -31,42 +44,60 @@
         "alt": "A-101 · Distribución del primer nivel. Las cotas y los ejes sitúan la sala, el jardín y la circulación.",
         "group": "Arquitectura",
         "sheet": "A-101",
-        "caption": "Distribución del primer nivel. Las cotas y los ejes sitúan la sala, el jardín y la circulación."
+        "caption": "Distribución del primer nivel. Las cotas y los ejes sitúan la sala, el jardín y la circulación.",
+        "width": 1901,
+        "height": 1176,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/planta-primer-nivel-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/planta-primer-nivel-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/planta-primer-nivel.webp 1901w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/corte-longitudinal.webp",
         "alt": "A-103 · Corte longitudinal A–A. La escalera permite seguir la relación entre niveles.",
         "group": "Arquitectura",
         "sheet": "A-103",
-        "caption": "Corte longitudinal A–A. La escalera permite seguir la relación entre niveles."
+        "caption": "Corte longitudinal A–A. La escalera permite seguir la relación entre niveles.",
+        "width": 1900,
+        "height": 1257,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/corte-longitudinal-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/corte-longitudinal-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/corte-longitudinal.webp 1900w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/detalle-cocina.webp",
         "alt": "A-105 · Detalle de cocina. Planta, secciones e isometría documentan el mismo ambiente que se ve en la portada.",
         "group": "Arquitectura",
         "sheet": "A-105",
-        "caption": "Detalle de cocina. Planta, secciones e isometría documentan el mismo ambiente que se ve en la portada."
+        "caption": "Detalle de cocina. Planta, secciones e isometría documentan el mismo ambiente que se ve en la portada.",
+        "width": 1901,
+        "height": 1584,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/detalle-cocina-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/detalle-cocina-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/detalle-cocina.webp 1901w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/cimentacion.webp",
         "alt": "E-101 · Planta de cimentación con cortes de los cimientos corridos y cuadro de columnas.",
         "group": "Estructuras",
         "sheet": "E-101",
-        "caption": "Planta de cimentación con cortes de los cimientos corridos y cuadro de columnas."
+        "caption": "Planta de cimentación con cortes de los cimientos corridos y cuadro de columnas.",
+        "width": 1901,
+        "height": 1596,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/cimentacion-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/cimentacion-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/cimentacion.webp 1901w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/losa-aligerada.webp",
         "alt": "E-102 · Losa aligerada. La planta se lee junto al detalle y la isometría del armado.",
         "group": "Estructuras",
         "sheet": "E-102",
-        "caption": "Losa aligerada. La planta se lee junto al detalle y la isometría del armado."
+        "caption": "Losa aligerada. La planta se lee junto al detalle y la isometría del armado.",
+        "width": 1901,
+        "height": 1583,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/losa-aligerada-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/losa-aligerada-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/losa-aligerada.webp 1901w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/zapatas.webp",
         "alt": "E-103 · Zapatas. Vistas de concreto, encofrado y acero con sus tablas de metrados.",
         "group": "Estructuras",
         "sheet": "E-103",
-        "caption": "Zapatas. Vistas de concreto, encofrado y acero con sus tablas de metrados."
+        "caption": "Zapatas. Vistas de concreto, encofrado y acero con sus tablas de metrados.",
+        "width": 1901,
+        "height": 1590,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/zapatas-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/zapatas-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/zapatas.webp 1901w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is101.webp",
@@ -74,7 +105,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS101",
         "caption": "Agua fría y caliente del primer nivel",
-        "alt": "IS101 · Agua fría y caliente del primer nivel"
+        "alt": "IS101 · Agua fría y caliente del primer nivel",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is101-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is101-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is101.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is102.webp",
@@ -82,7 +116,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS102",
         "caption": "Agua fría y caliente del segundo nivel",
-        "alt": "IS102 · Agua fría y caliente del segundo nivel"
+        "alt": "IS102 · Agua fría y caliente del segundo nivel",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is102-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is102-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is102.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is103.webp",
@@ -90,7 +127,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS103",
         "caption": "Agua fría y caliente del tercer nivel y detalles de aparatos",
-        "alt": "IS103 · Agua fría y caliente del tercer nivel y detalles de aparatos"
+        "alt": "IS103 · Agua fría y caliente del tercer nivel y detalles de aparatos",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is103-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is103-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is103.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is104.webp",
@@ -98,7 +138,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS104",
         "caption": "Isometría de abastecimiento y metrados de tuberías",
-        "alt": "IS104 · Isometría de abastecimiento y metrados de tuberías"
+        "alt": "IS104 · Isometría de abastecimiento y metrados de tuberías",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is104-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is104-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is104.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is105.webp",
@@ -106,7 +149,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS105",
         "caption": "Desagüe del primer nivel y detalle de conexiones",
-        "alt": "IS105 · Desagüe del primer nivel y detalle de conexiones"
+        "alt": "IS105 · Desagüe del primer nivel y detalle de conexiones",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is105-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is105-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is105.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is106.webp",
@@ -114,7 +160,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS106",
         "caption": "Desagüe del segundo nivel, caja de registro y ventilación",
-        "alt": "IS106 · Desagüe del segundo nivel, caja de registro y ventilación"
+        "alt": "IS106 · Desagüe del segundo nivel, caja de registro y ventilación",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is106-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is106-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is106.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is107.webp",
@@ -122,7 +171,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS107",
         "caption": "Isometría de desagüe y cuadro de accesorios",
-        "alt": "IS107 · Isometría de desagüe y cuadro de accesorios"
+        "alt": "IS107 · Isometría de desagüe y cuadro de accesorios",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is107-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is107-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is107.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is108.webp",
@@ -130,7 +182,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS108",
         "caption": "Corte fugado de los servicios higiénicos",
-        "alt": "IS108 · Corte fugado de los servicios higiénicos"
+        "alt": "IS108 · Corte fugado de los servicios higiénicos",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is108-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is108-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is108.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is109.webp",
@@ -138,7 +193,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS109",
         "caption": "Baño del primer nivel en planta, isometría y cortes",
-        "alt": "IS109 · Baño del primer nivel en planta, isometría y cortes"
+        "alt": "IS109 · Baño del primer nivel en planta, isometría y cortes",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is109-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is109-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is109.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is110.webp",
@@ -146,7 +204,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS110",
         "caption": "Cisterna en planta, cortes e isometría",
-        "alt": "IS110 · Cisterna en planta, cortes e isometría"
+        "alt": "IS110 · Cisterna en planta, cortes e isometría",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is110-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is110-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is110.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/is111.webp",
@@ -154,7 +215,10 @@
         "group": "Instalaciones sanitarias",
         "sheet": "IS111",
         "caption": "Tanque elevado y conexión con la vivienda",
-        "alt": "IS111 · Tanque elevado y conexión con la vivienda"
+        "alt": "IS111 · Tanque elevado y conexión con la vivienda",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/is111-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/is111-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/is111.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/ie101.webp",
@@ -162,7 +226,10 @@
         "group": "Instalaciones eléctricas",
         "sheet": "IE101",
         "caption": "Planta eléctrica del primer nivel y tablero general",
-        "alt": "IE101 · Planta eléctrica del primer nivel y tablero general"
+        "alt": "IE101 · Planta eléctrica del primer nivel y tablero general",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/ie101-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/ie101-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/ie101.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/ie102.webp",
@@ -170,7 +237,10 @@
         "group": "Instalaciones eléctricas",
         "sheet": "IE102",
         "caption": "Isometría de alumbrado y tomacorrientes",
-        "alt": "IE102 · Isometría de alumbrado y tomacorrientes"
+        "alt": "IE102 · Isometría de alumbrado y tomacorrientes",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/ie102-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/ie102-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/ie102.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/ie103.webp",
@@ -178,7 +248,10 @@
         "group": "Instalaciones eléctricas",
         "sheet": "IE103",
         "caption": "Alumbrado del primer nivel en planta y 3D",
-        "alt": "IE103 · Alumbrado del primer nivel en planta y 3D"
+        "alt": "IE103 · Alumbrado del primer nivel en planta y 3D",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/ie103-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/ie103-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/ie103.webp 1209w"
       },
       {
         "src": "/media/projects/anka-vivienda-unifamiliar/mep/ie104.webp",
@@ -186,7 +259,10 @@
         "group": "Instalaciones eléctricas",
         "sheet": "IE104",
         "caption": "Alumbrado y tomacorrientes de la sala en planta, isometría y corte",
-        "alt": "IE104 · Alumbrado y tomacorrientes de la sala en planta, isometría y corte"
+        "alt": "IE104 · Alumbrado y tomacorrientes de la sala en planta, isometría y corte",
+        "width": 1209,
+        "height": 1013,
+        "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/ie104-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/ie104-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/mep/ie104.webp 1209w"
       }
     ]
   },
@@ -194,12 +270,20 @@
     "id": "modul-ai",
     "title": "MODUL-AI",
     "category": "Experiencias digitales",
+    "bookCategory": "HERRAMIENTAS BIM / TECNOLOGÍA",
     "year": "2026",
+    "type": "Aplicación web interactiva",
+    "role": "Diseño y desarrollo web",
+    "problem": "Agilizar la exploración temprana de configuraciones de vivienda modular y su visualización espacial.",
+    "concept": "Interfaz digital de diseño generativo centrada en módulos habitables y lectura espacial inmediata.",
+    "process": "Desarrollo en React enfocado en pruebas rápidas de configuración y visualización en navegador.",
+    "result": "Aplicación web publicada y accesible en línea para explorar alternativas de vivienda modular.",
     "description": "Exploración de diseño generativo para vivienda modular y visualización de espacios.",
     "tools": [
       "React",
       "Diseño generativo"
     ],
+    "inBook": true,
     "visual": 3,
     "url": "https://modul-ai-theta.vercel.app",
     "demo": false,
@@ -211,12 +295,20 @@
     "id": "arqui-facil",
     "title": "ARQUI-FÁCIL",
     "category": "Experiencias digitales",
+    "bookCategory": "HERRAMIENTAS BIM / TECNOLOGÍA",
     "year": "2026",
+    "type": "Aplicación web interactiva",
+    "role": "Diseño y desarrollo web",
+    "problem": "Estructurar el programa arquitectónico y las relaciones funcionales entre ambientes antes de pasar al diseño.",
+    "concept": "Herramienta interactiva que convierte listados de ambientes en matrices y diagramas funcionales claros.",
+    "process": "Desarrollo en React orientado a la programación arquitectónica para estudiantes y proyectistas.",
+    "result": "Aplicación publicada en línea para construir programas, relaciones y diagramas de espacios.",
     "description": "Herramienta para explorar el programa arquitectónico, las relaciones funcionales y los diagramas de espacios.",
     "tools": [
       "React",
       "Programación arquitectónica"
     ],
+    "inBook": true,
     "visual": 1,
     "url": "https://arqui-facil-app-para-programa-arqui.vercel.app",
     "demo": false,
@@ -228,12 +320,15 @@
     "id": "habitar-futuro",
     "title": "Habitar el futuro",
     "category": "Arquitectura",
+    "badge": "Demo",
     "year": "2026",
+    "type": "Estudio conceptual · Demo",
     "description": "Estudio conceptual de vivienda modular. Ilustración de demostración a sustituir por un proyecto documentado.",
     "tools": [
       "Revit",
       "Dynamo"
     ],
+    "inBook": false,
     "visual": 0,
     "demo": true,
     "status": "published",
@@ -244,12 +339,15 @@
     "id": "codigo-construye",
     "title": "Código que construye",
     "category": "Automatización",
+    "badge": "Demo",
     "year": "2026",
+    "type": "Muestra conceptual · Demo",
     "description": "Presentación conceptual de automatización BIM. Contenido de muestra para incorporar casos reales.",
     "tools": [
       "Python",
       "pyRevit"
     ],
+    "inBook": false,
     "visual": 2,
     "demo": true,
     "status": "published",
@@ -260,20 +358,32 @@
     "id": "proyecto-en-estudio",
     "title": "Proyecto en estudio · Experiencia inmersiva",
     "category": "Exploración visual",
+    "bookCategory": "EN DESARROLLO",
+    "badge": "En desarrollo",
     "year": "2026",
+    "type": "Prototipo editorial · En desarrollo",
+    "role": "Diseño de experiencia y desarrollo front-end",
+    "problem": "Explorar un formato cinematográfico propio para presentar futuros proyectos arquitectónicos en la web.",
+    "concept": "Recorrido visual en tono oscuro con iluminación cálida, acercamientos vinculados al desplazamiento y galería interactiva.",
+    "process": "Maquetación en HTML, CSS y JavaScript utilizando de forma provisional las láminas del ejercicio ANKA Studio.",
+    "result": "Prototipo navegable en línea listo para recibir el material definitivo del próximo proyecto.",
     "description": "Prototipo de presentación cinematográfica para un proyecto aún por definir. Utiliza temporalmente la vista interior y planos del ejercicio ANKA Studio, con acercamientos al hacer scroll, luz ámbar y una galería interactiva. Las imágenes representan el ejercicio ANKA y sirven como referencia provisional.",
     "tools": [
       "HTML",
       "CSS",
       "JavaScript"
     ],
+    "inBook": true,
     "status": "published",
     "demo": true,
     "visual": 1,
-    "url": "https://pagina-web-yhovel.vercel.app/proyectos/en-estudio/",
+    "url": "/proyectos/en-estudio/",
     "cover": {
       "src": "/media/projects/anka-vivienda-unifamiliar/portada-cocina.webp",
-      "alt": "A-108 · Vista interior de la cocina de la vivienda unifamiliar"
+      "alt": "A-108 · Vista interior de la cocina de la vivienda unifamiliar",
+      "width": 1901,
+      "height": 1069,
+      "srcSet": "/media/projects/anka-vivienda-unifamiliar/variants/portada-cocina-480w.webp 480w, /media/projects/anka-vivienda-unifamiliar/variants/portada-cocina-960w.webp 960w, /media/projects/anka-vivienda-unifamiliar/portada-cocina.webp 1901w"
     },
     "gallery": []
   }

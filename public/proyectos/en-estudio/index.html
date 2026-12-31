@@ -76,9 +76,9 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 /* 3 · materia */
 .material{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:100svh;background:var(--ink)}
 .material-copy{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:96px var(--pad) 120px;background:#FFFFFF;color:var(--ink)}
-.material-copy .dim{color:#07090B73}
+.material-copy .dim{color:#464a50}
 .material h2{font-size:clamp(56px,6.6vw,110px);line-height:.96}
-.material-copy p{max-width:290px;font-size:16px;line-height:1.55;color:#07090Bb3}
+.material-copy p{max-width:290px;font-size:16px;line-height:1.55;color:#2e3338}
 .material-fig{position:relative;overflow:hidden;--mx:58%;--my:42%;cursor:crosshair}
 .material-fig img{position:absolute;inset:0}
 .material-fig .base{filter:brightness(.55) saturate(.8)}
@@ -111,7 +111,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .v-fig::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,#07090Bb3 100%)}
 .v-stage .label{position:absolute;top:34px;left:var(--pad);z-index:2}
 .quote{position:absolute;z-index:2;left:var(--pad);right:var(--pad);bottom:clamp(110px,15vh,150px);max-width:11em;font-size:clamp(48px,7.4vw,124px);line-height:1;letter-spacing:-.045em;text-wrap:balance}
-.quote .wd{opacity:.16;transition:opacity .35s}.quote .wd.on{opacity:1}
+.quote .wd{opacity:.62;transition:opacity .35s}.quote .wd.on{opacity:1}
 
 /* 6 · cierre-escaparate */
 .close{position:relative;isolation:isolate;min-height:100svh;padding:96px var(--pad) 0;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
@@ -197,7 +197,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 
   <div class="layer hero">
    <header class="mast">
-    <a class="brand" href="/#work" aria-label="Volver al portafolio">← YHOVEL</a>
+    <a class="brand" href="/#work" aria-label="YHOVEL — Volver al portafolio">← YHOVEL</a>
     <a class="request" href="#contacto">Preparar idea <span class="acc" aria-hidden="true">↗</span></a>
    </header>
    <h1 class="headline" aria-label="Proyecto en exploración"><span class="w w1" aria-hidden="true">Proyecto</span><span class="w w2" aria-hidden="true">en estudio</span></h1>
@@ -300,10 +300,9 @@ const story = $('.story');
 const stage = $('.stage');
 const vertical = $('.vertical');
 const words = $('.quote').textContent.split(/\s+/);
-$('.quote').setAttribute('aria-label', $('.quote').textContent);
 $('.quote').replaceChildren(...words.map(word => {
   const span = document.createElement('span');
-  span.className = 'wd'; span.textContent = word + ' '; span.setAttribute('aria-hidden','true');
+  span.className = 'wd'; span.textContent = word + ' ';
   return span;
 }));
 const quoteWords = all('.quote .wd');

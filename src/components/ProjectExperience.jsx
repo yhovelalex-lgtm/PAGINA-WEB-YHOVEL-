@@ -6,7 +6,7 @@ export default function ProjectExperience({ projects, onOpen }) {
   const project = projects.find(item => item.id === 'proyecto-en-estudio');
   if (!project) return null;
   return <section id="proyecto-en-estudio" className="project-experience" aria-labelledby="experience-title">
-    <a className="experience-preview" href="/proyectos/en-estudio/" aria-label="Explorar Proyecto en estudio">
+    <a className="experience-preview" href="/proyectos/en-estudio/" aria-label="Explorar experiencia — Proyecto en estudio">
       <ProjectMedia project={project}/>
       <span>Explorar experiencia ↗</span>
     </a>
