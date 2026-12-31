@@ -475,6 +475,55 @@
   outline-offset: 2px;
 }
 
+.cs-award-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #111111;
+  color: #f3f2ee;
+  font: 600 12px/1 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  letter-spacing: 0.03em;
+}
+
+.cs-award-pill svg {
+  color: #e29148;
+}
+
+.cs-video-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cs-video-head .cs-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cs-video-head h3 {
+  margin: 4px 0 0;
+  font: 700 1.45rem/1.15 'Inter Tight', 'DM Sans', sans-serif;
+}
+
+.cs-video-frame {
+  border-radius: 6px;
+  overflow: hidden;
+  background: #0b0c0e;
+  border: 1px solid #d4d1c8;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.16);
+}
+
+.cs-video-frame video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #060708;
+}
+
 @media (max-width: 820px) {
   .cs-hero,
   .cs-narrative {

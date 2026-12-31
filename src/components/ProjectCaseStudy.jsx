@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import { ArrowUpRight, Mail, X } from 'lucide-react';
+import { ArrowUpRight, Award, Film, Mail, X } from 'lucide-react';
 import ProjectMedia from './ProjectMedia';
 import ProjectGallery from './ProjectGallery';
 import '../styles/case-study.css';
@@ -65,6 +65,12 @@ export default function ProjectCaseStudy({ project, onClose, onContact }) {
               <span className="cs-eyebrow">
                 {project.year} {project.location ? `· ${project.location}` : ''}
               </span>
+              {project.award && (
+                <div className="cs-award-pill">
+                  <Award size={14} aria-hidden="true" />
+                  <span>{project.award}</span>
+                </div>
+              )}
               <h2 id="cs-title">{project.title}</h2>
               <p className="cs-lead">{project.description}</p>
               <div className="cs-actions">
@@ -131,6 +137,28 @@ export default function ProjectCaseStudy({ project, onClose, onContact }) {
                   <p>{text}</p>
                 </div>
               ))}
+            </section>
+          )}
+
+          {project.video?.src && (
+            <section className="cs-video-section" aria-label="Recorrido arquitectónico en video">
+              <div className="cs-video-head">
+                <span className="cs-eyebrow">
+                  <Film size={13} aria-hidden="true" /> RECORRIDO ARQUITECTÓNICO
+                </span>
+                <h3>{project.video.title || 'Recorrido virtual del proyecto'}</h3>
+              </div>
+              <div className="cs-video-frame">
+                <video
+                  controls
+                  playsInline
+                  preload="none"
+                  poster={project.video.poster}
+                >
+                  <source src={project.video.src} type="video/mp4" />
+                  Tu navegador no admite la reproducción de video HTML5.
+                </video>
+              </div>
             </section>
           )}
 
