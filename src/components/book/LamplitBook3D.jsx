@@ -404,16 +404,30 @@ export default function LamplitBook3D({
     if (spreadIndex !== current) {
       const dir = spreadIndex > current ? 1 : -1;
       const steps = Math.abs(spreadIndex - current);
-      // Cascade through intermediate spreads rapidly when jumping from index
-      for (let s = 1; s <= steps; s++) {
-        const from = current + dir * (s - 1);
-        const to = current + dir * s;
-        st.flipQueue.push({
-          from,
-          to,
-          dir,
-          speed: steps > 1 ? 5.4 : 2.1,
-        });
+      if (steps <= 3) {
+        for (let s = 1; s <= steps; s++) {
+          st.flipQueue.push({
+            from: current + dir * (s - 1),
+            to: current + dir * s,
+            dir,
+            speed: steps > 1 ? 5.6 : 2.1,
+          });
+        }
+      } else {
+        // Tactile riffle-jump: flip 2 intermediate sheets rapidly and land smoothly on destination
+        const mid1 = current + Math.round((spreadIndex - current) * 0.34);
+        const mid2 = current + Math.round((spreadIndex - current) * 0.72);
+        const stops = [current, mid1, mid2, spreadIndex];
+        for (let i = 0; i < stops.length - 1; i++) {
+          if (stops[i] !== stops[i + 1]) {
+            st.flipQueue.push({
+              from: stops[i],
+              to: stops[i + 1],
+              dir,
+              speed: i === stops.length - 2 ? 3.4 : 7.2,
+            });
+          }
+        }
       }
     }
   }, [spreadIndex, mode]);

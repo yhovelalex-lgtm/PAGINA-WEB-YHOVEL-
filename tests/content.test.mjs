@@ -62,9 +62,16 @@ test('permite catálogo vacío y borradores explícitos', () => {
   assert.equal(validateProjects([{ ...project, status: 'draft' }])[0].status, 'draft');
 });
 
-test('las apps deben tener enlaces seguros e IDs únicos', () => {
-  const app = { id: 'a', name: 'App', description: 'Demo', url: 'https://example.com' };
+test('las apps deben tener enlaces seguros, portadas válidas e IDs únicos', () => {
+  const app = {
+    id: 'a',
+    name: 'App',
+    description: 'Demo',
+    url: 'https://example.com',
+    cover: { src: '/media/projects/modul-ai/vista.webp', alt: 'Vista' },
+  };
   assert.equal(validateApps([app]).length, 1);
   assert.throws(() => validateApps([app, app]));
   assert.throws(() => validateApps([{ ...app, url: 'file:///secret' }]));
+  assert.throws(() => validateApps([{ ...app, cover: { src: 'javascript:alert(1)', alt: 'x' } }]));
 });

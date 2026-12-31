@@ -30,6 +30,11 @@ try {
       throw Error(`Falta el póster ${project.video.poster}`);
     }
   }
+  for (const app of apps) {
+    if (app.cover?.src?.startsWith('/media/') && !fs.existsSync(path.join('public', app.cover.src))) {
+      throw Error(`Falta la portada de app ${app.cover.src}`);
+    }
+  }
   console.log(`Contenido válido: ${projects.length} proyectos (${projects.filter(p => p.status === 'published').length} visibles), ${apps.length} aplicaciones.`);
 } catch (e) {
   console.error('ERROR DE CONTENIDO:', e.message);

@@ -7,9 +7,9 @@ import { parseProjectSlug } from '../src/hooks/useProjectDetail.js';
 const projects = JSON.parse(fs.readFileSync('public/content/projects.json', 'utf8'));
 const site = JSON.parse(fs.readFileSync('public/content/site.json', 'utf8'));
 
-test('construye el libro editorial con Choquequirao en portada, VIVACC 1er Lugar, CAP Piura, ANKA, Progresiva, Lurín y apps', () => {
+test('construye el libro editorial con Choquequirao en portada, VIVACC 1er Lugar, CAP Piura, ANKA, Progresiva, Lurín y apps Top 7 AECODE', () => {
   const { spreads, indexEntries } = buildBookData(projects, site);
-  assert.ok(spreads.length >= 14);
+  assert.ok(spreads.length >= 16);
   assert.equal(spreads[0].left.kind, 'contents');
   assert.equal(spreads[0].right.kind, 'feature-cover');
   assert.equal(spreads[0].right.projectId, 'choquequirao-saruykuy');
@@ -19,8 +19,8 @@ test('construye el libro editorial con Choquequirao en portada, VIVACC 1er Lugar
   assert.ok(indexEntries.some(e => e.projectId === 'anka-vivienda-unifamiliar'));
   assert.ok(indexEntries.some(e => e.projectId === 'vivienda-progresiva-2024'));
   assert.ok(indexEntries.some(e => e.projectId === 'parque-del-agua-lurin'));
-  assert.ok(indexEntries.some(e => e.title === 'MODUL-AI'));
-  assert.ok(indexEntries.some(e => e.title === 'ARQUI-FÁCIL'));
+  assert.ok(indexEntries.some(e => e.title === 'MODUL-AI' && e.category.includes('TOP 7')));
+  assert.ok(indexEntries.some(e => e.title === 'ARQUI-FÁCIL' && e.category.includes('TOP 7')));
   assert.ok(indexEntries.some(e => e.category === 'EN DESARROLLO'));
 });
 

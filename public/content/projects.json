@@ -858,53 +858,177 @@
   },
   {
     "id": "modul-ai",
-    "title": "MODUL-AI",
+    "title": "MODUL-AI · Vivienda Modular Generativa",
     "category": "Experiencias digitales",
-    "bookCategory": "HERRAMIENTAS BIM / TECNOLOGÍA",
+    "bookCategory": "★ TOP 7 · AECODE BECARIOS",
+    "badge": "Top 7 AECODE",
+    "award": "Top 7 Mejores Proyectos · Curso AECODE Becarios",
     "year": "2026",
-    "type": "Aplicación web interactiva",
-    "role": "Diseño y desarrollo web",
-    "problem": "Agilizar la exploración temprana de configuraciones de vivienda modular y su visualización espacial.",
-    "concept": "Interfaz digital de diseño generativo centrada en módulos habitables y lectura espacial inmediata.",
-    "process": "Desarrollo en React enfocado en pruebas rápidas de configuración y visualización en navegador.",
-    "result": "Aplicación web publicada y accesible en línea para explorar alternativas de vivienda modular.",
-    "description": "Exploración de diseño generativo para vivienda modular y visualización de espacios.",
+    "location": "Aplicación web en línea · AECODE",
+    "type": "Plataforma web interactiva · Diseño generativo modular 2D / 3D",
+    "role": "Concepción arquitectónica, lógica generativa y desarrollo front-end / 3D",
+    "problem": "Agilizar la exploración temprana de viviendas modulares progresivas en lotes urbanos variables sin perder control sobre la retícula constructiva, la reserva de ampliación ni las cantidades de obra.",
+    "concept": "Estudio digital en navegador que traduce frente, fondo, módulo constructivo (ej. 3 m) y programa (dormitorios y baños) en tres alternativas tipológicas simultáneas —Equilibrio, Privacidad y Servicios— con lectura 2D y 3D sincronizada.",
+    "process": "Implementación en React y motor 3D en tiempo real con circulación adaptable al arrastrar ambientes, fijación selectiva de recintos al regenerar, personalización de celosías plegables y pintura de muros, deslizador de despiece axonométrico (0–100 %) y exportación a SVG, PNG, CSV y JSON.",
+    "result": "Seleccionado entre los 7 mejores proyectos del Curso de AECODE Becarios. Plataforma publicada y operativa con cálculo instantáneo de metrados conceptuales.",
+    "description": "Plataforma web seleccionada entre los 7 mejores proyectos del Curso de AECODE Becarios. Permite generar alternativas de vivienda modular sobre grilla constructiva, editar recintos en vista dividida 2D + 3D, inspeccionar el despiece axonométrico con metrados en vivo y exportar planos SVG, renders PNG y tablas CSV.",
     "tools": [
       "React",
-      "Diseño generativo"
+      "Three.js / WebGL",
+      "Diseño generativo",
+      "Metrados CSV / SVG"
     ],
     "inBook": true,
     "visual": 3,
     "url": "https://modul-ai-theta.vercel.app",
     "demo": false,
     "status": "published",
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "/media/projects/modul-ai/vista-dividida-2d-3d.webp",
+      "alt": "MODUL-AI · Vista dividida con planta arquitectónica 2D, modelo axonométrico 3D y 3 alternativas generativas",
+      "width": 1440,
+      "height": 900,
+      "srcSet": "/media/projects/modul-ai/variants/vista-dividida-2d-3d-480w.webp 480w, /media/projects/modul-ai/variants/vista-dividida-2d-3d-960w.webp 960w, /media/projects/modul-ai/vista-dividida-2d-3d.webp 1440w"
+    },
+    "gallery": [
+      {
+        "src": "/media/projects/modul-ai/vista-dividida-2d-3d.webp",
+        "alt": "MODUL-AI · Vista dividida 2D + 3D mostrando Alternativa A (Equilibrio, 108 m²) con inspector de ambientes",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/modul-ai/variants/vista-dividida-2d-3d-480w.webp 480w, /media/projects/modul-ai/variants/vista-dividida-2d-3d-960w.webp 960w, /media/projects/modul-ai/vista-dividida-2d-3d.webp 1440w",
+        "group": "Generación 2D + 3D",
+        "sheet": "MOD-01",
+        "caption": "Vista dividida sincronizada: planta 2D con reserva de ampliación, modelo 3D y panel de alternativas"
+      },
+      {
+        "src": "/media/projects/modul-ai/despiece-axonometrico-3d.webp",
+        "alt": "MODUL-AI · Axonométrica explotada con techo y despiece al 45 % más cuadro de metrados conceptuales",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/modul-ai/variants/despiece-axonometrico-3d-480w.webp 480w, /media/projects/modul-ai/variants/despiece-axonometrico-3d-960w.webp 960w, /media/projects/modul-ai/despiece-axonometrico-3d.webp 1440w",
+        "group": "Modelo 3D y Despiece",
+        "sheet": "MOD-02",
+        "caption": "Despiece axonométrico interactivo al 45 % con losa flotante, paneles modulares y metrados en vivo"
+      },
+      {
+        "src": "/media/projects/modul-ai/perspectiva-3d-acabados.webp",
+        "alt": "MODUL-AI · Perspectiva 3D interior con muros personalizados, celosías plegables de madera y mobiliario",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/modul-ai/variants/perspectiva-3d-acabados-480w.webp 480w, /media/projects/modul-ai/variants/perspectiva-3d-acabados-960w.webp 960w, /media/projects/modul-ai/perspectiva-3d-acabados.webp 1440w",
+        "group": "Modelo 3D y Despiece",
+        "sheet": "MOD-03",
+        "caption": "Personalización de acabados en 3D, celosías plegables de madera y cuantificación de muros y vanos"
+      },
+      {
+        "src": "/media/projects/modul-ai/planta-generativa-ampliacion.webp",
+        "alt": "MODUL-AI · Planta arquitectónica 2D generada para lote 14 × 18 m (3 dormitorios, 2 baños, 126 m²)",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/modul-ai/variants/planta-generativa-ampliacion-480w.webp 480w, /media/projects/modul-ai/variants/planta-generativa-ampliacion-960w.webp 960w, /media/projects/modul-ai/planta-generativa-ampliacion.webp 1440w",
+        "group": "Generación 2D + 3D",
+        "sheet": "MOD-04",
+        "caption": "Generación tipológica B (Privacidad, 126 m²) con circulación adaptable y reserva posterior de crecimiento"
+      }
+    ]
   },
   {
     "id": "arqui-facil",
-    "title": "ARQUI-FÁCIL",
+    "title": "ARQUI-FÁCIL · Del Programa a la Forma",
     "category": "Experiencias digitales",
-    "bookCategory": "HERRAMIENTAS BIM / TECNOLOGÍA",
+    "bookCategory": "★ TOP 7 · AECODE BECARIOS",
+    "badge": "Top 7 AECODE",
+    "award": "Top 7 Mejores Proyectos · Curso AECODE Becarios",
     "year": "2026",
-    "type": "Aplicación web interactiva",
-    "role": "Diseño y desarrollo web",
-    "problem": "Estructurar el programa arquitectónico y las relaciones funcionales entre ambientes antes de pasar al diseño.",
-    "concept": "Herramienta interactiva que convierte listados de ambientes en matrices y diagramas funcionales claros.",
-    "process": "Desarrollo en React orientado a la programación arquitectónica para estudiantes y proyectistas.",
-    "result": "Aplicación publicada en línea para construir programas, relaciones y diagramas de espacios.",
-    "description": "Herramienta para explorar el programa arquitectónico, las relaciones funcionales y los diagramas de espacios.",
+    "location": "Aplicación web en línea · AECODE",
+    "type": "Plataforma web interactiva · Programación arquitectónica en 6 módulos",
+    "role": "Diseño de flujo metodológico, algoritmos gráficos y desarrollo web",
+    "problem": "Conectar de manera fluida y visual las etapas previas al anteproyecto —cuadro de áreas, matriz de ponderación, topología funcional y zonificación— que suelen fragmentarse entre hojas de cálculo y dibujo manual.",
+    "concept": "Espacio de trabajo continuo de 6 módulos donde cada cambio en el programa arquitectónico actualiza automáticamente la matriz triangular, la fusión orgánica Metaball por macrozonas, los diagramas de recorridos, los esquemas en planta y las láminas A3.",
+    "process": "Desarrollo en React con guardado local automático, importación desde Excel, paletas gráficas (Bauhaus, Blueprint, Minimalista), simulación física de burbujas Metaball, trazado ortogonal asistido, generador experimental de plantas (Top 1–6) y exportador PDF/PNG/JPG de hasta 300 ppp.",
+    "result": "Reconocido entre los 7 mejores proyectos del Curso de AECODE Becarios. Aplicación publicada para estudiantes y proyectistas de arquitectura.",
+    "description": "Plataforma reconocida entre los 7 mejores proyectos del Curso de AECODE Becarios. Articula 6 módulos para pasar del programa arquitectónico (importable desde Excel) a la matriz funcional triangular, topología orgánica Metaball, diagrama de relaciones con recorridos, esquemas generativos de planta y láminas listas para exportar en PDF.",
     "tools": [
       "React",
-      "Programación arquitectónica"
+      "Programación arquitectónica",
+      "Topología Metaball",
+      "Exportación PDF / A3"
     ],
     "inBook": true,
     "visual": 1,
     "url": "https://arqui-facil-app-para-programa-arqui.vercel.app",
     "demo": false,
     "status": "published",
-    "cover": null,
-    "gallery": []
+    "cover": {
+      "src": "/media/projects/arqui-facil/topologia-metaball.webp",
+      "alt": "ARQUI-FÁCIL · Diagrama interactivo de Topología Metaball agrupando macrozonas en paleta Bauhaus",
+      "width": 1440,
+      "height": 900,
+      "srcSet": "/media/projects/arqui-facil/variants/topologia-metaball-480w.webp 480w, /media/projects/arqui-facil/variants/topologia-metaball-960w.webp 960w, /media/projects/arqui-facil/topologia-metaball.webp 1440w"
+    },
+    "gallery": [
+      {
+        "src": "/media/projects/arqui-facil/topologia-metaball.webp",
+        "alt": "ARQUI-FÁCIL · Módulo 03 Topología Metaball con fusión orgánica de macrozonas para 11 recintos (1,760 m²)",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/arqui-facil/variants/topologia-metaball-480w.webp 480w, /media/projects/arqui-facil/variants/topologia-metaball-960w.webp 960w, /media/projects/arqui-facil/topologia-metaball.webp 1440w",
+        "group": "Topología y Relaciones",
+        "sheet": "AF-03",
+        "caption": "03 Topología Metaball: simulación física de burbujas proporcionales al área y envolvente por macrozona"
+      },
+      {
+        "src": "/media/projects/arqui-facil/programa-arquitectonico.webp",
+        "alt": "ARQUI-FÁCIL · Módulo 01 Programa arquitectónico con indicadores de superficie, macrozonas e importación Excel",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/arqui-facil/variants/programa-arquitectonico-480w.webp 480w, /media/projects/arqui-facil/variants/programa-arquitectonico-960w.webp 960w, /media/projects/arqui-facil/programa-arquitectonico.webp 1440w",
+        "group": "Programa y Matriz",
+        "sheet": "AF-01",
+        "caption": "01 Programa arquitectónico: edición por macrozonas, indicadores de área total e importación desde Excel"
+      },
+      {
+        "src": "/media/projects/arqui-facil/matriz-funcional-bauhaus.webp",
+        "alt": "ARQUI-FÁCIL · Módulo 02 Matriz funcional triangular en paleta Bauhaus con vínculos directos e indirectos",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/arqui-facil/variants/matriz-funcional-bauhaus-480w.webp 480w, /media/projects/arqui-facil/variants/matriz-funcional-bauhaus-960w.webp 960w, /media/projects/arqui-facil/matriz-funcional-bauhaus.webp 1440w",
+        "group": "Programa y Matriz",
+        "sheet": "AF-02",
+        "caption": "02 Matriz funcional triangular: ponderación de relaciones directas/indirectas y sumatoria Σ automática"
+      },
+      {
+        "src": "/media/projects/arqui-facil/diagrama-relaciones-recorridos.webp",
+        "alt": "ARQUI-FÁCIL · Módulo 04 Diagrama ortogonal de relaciones organizado desde burbujas con recorridos activos",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/arqui-facil/variants/diagrama-relaciones-recorridos-480w.webp 480w, /media/projects/arqui-facil/variants/diagrama-relaciones-recorridos-960w.webp 960w, /media/projects/arqui-facil/diagrama-relaciones-recorridos.webp 1440w",
+        "group": "Topología y Relaciones",
+        "sheet": "AF-04",
+        "caption": "04 Diagrama de relaciones: conversión automática desde burbujas a grilla ortogonal con capa de recorridos"
+      },
+      {
+        "src": "/media/projects/arqui-facil/esquemas-plantas-generativas.webp",
+        "alt": "ARQUI-FÁCIL · Módulo 05 Esquemas experimentales de zonificación en planta (Planta Top 1 y Top 2)",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/arqui-facil/variants/esquemas-plantas-generativas-480w.webp 480w, /media/projects/arqui-facil/variants/esquemas-plantas-generativas-960w.webp 960w, /media/projects/arqui-facil/esquemas-plantas-generativas.webp 1440w",
+        "group": "Plantas y Láminas",
+        "sheet": "AF-05",
+        "caption": "05 Esquemas de planta: generación automática de propuestas de zonificación según proporción del lote"
+      },
+      {
+        "src": "/media/projects/arqui-facil/estudio-laminas-exportacion.webp",
+        "alt": "ARQUI-FÁCIL · Módulo 06 Estudio de láminas A3 para diagramación y exportación en PDF, PNG y JPG",
+        "width": 1440,
+        "height": 900,
+        "srcSet": "/media/projects/arqui-facil/variants/estudio-laminas-exportacion-480w.webp 480w, /media/projects/arqui-facil/variants/estudio-laminas-exportacion-960w.webp 960w, /media/projects/arqui-facil/estudio-laminas-exportacion.webp 1440w",
+        "group": "Plantas y Láminas",
+        "sheet": "AF-06",
+        "caption": "06 Estudio de láminas: composición editorial multipágina en formato A4/A3/A2 y exportación hasta 300 ppp"
+      }
+    ]
   },
   {
     "id": "proyecto-en-estudio",
@@ -913,7 +1037,8 @@
     "bookCategory": "EN DESARROLLO",
     "badge": "En desarrollo",
     "year": "2026",
-    "type": "Prototipo editorial · En desarrollo",
+    "location": "Laboratorio web · Puno, Perú",
+    "type": "Prototipo editorial interactivo · En desarrollo",
     "role": "Diseño de experiencia y desarrollo front-end",
     "problem": "Explorar un formato cinematográfico propio para presentar futuros proyectos arquitectónicos en la web.",
     "concept": "Recorrido visual en tono oscuro con iluminación cálida, acercamientos vinculados al desplazamiento y galería interactiva.",
@@ -945,8 +1070,14 @@
     "category": "Arquitectura",
     "badge": "Demo",
     "year": "2026",
-    "type": "Estudio conceptual · Demo",
-    "description": "Estudio conceptual de vivienda modular. Ilustración de demostración a sustituir por un proyecto documentado.",
+    "location": "Espacio reservado · Próxima publicación",
+    "type": "Estudio conceptual · Muestra de plantilla",
+    "role": "Espacio reservado para próximo proyecto arquitectónico",
+    "problem": "Ficha conceptual de referencia conservada mientras se termina de curar el siguiente expediente arquitectónico del archivo personal.",
+    "concept": "Exploración paramétrica de agrupaciones habitacionales modulares adaptables a distintas pendientes y orientaciones.",
+    "process": "Preparación de planimetría base en Revit y rutinas de modulación geométrica en Dynamo.",
+    "result": "Tarjeta demostrativa identificada como Demo; los proyectos reales documentados se encuentran en las posiciones 01 a 08 del portafolio.",
+    "description": "Estudio conceptual de vivienda modular. Ilustración de demostración conservada como espacio reservado para próxima incorporación documental.",
     "tools": [
       "Revit",
       "Dynamo"
@@ -964,11 +1095,18 @@
     "category": "Automatización",
     "badge": "Demo",
     "year": "2026",
-    "type": "Muestra conceptual · Demo",
-    "description": "Presentación conceptual de automatización BIM. Contenido de muestra para incorporar casos reales.",
+    "location": "Espacio reservado · Próxima publicación",
+    "type": "Muestra conceptual · Automatización BIM",
+    "role": "Espacio reservado para scripts Dynamo / pyRevit",
+    "problem": "Ficha conceptual reservada para documentar flujos de automatización de láminas, nomenclaturas y metrados dentro de Autodesk Revit.",
+    "concept": "Estandarización de tareas repetitivas de modelado y documentación técnica mediante nodos visuales y scripts en Python.",
+    "process": "Estructuración de rutinas de verificación de parámetros y creación asistida de vistas.",
+    "result": "Tarjeta demostrativa identificada como Demo; consulta MODUL-AI y ARQUI-FÁCIL para explorar herramientas digitales ya publicadas en línea.",
+    "description": "Presentación conceptual de automatización BIM. Contenido de muestra conservado para la próxima incorporación de rutinas Dynamo y pyRevit.",
     "tools": [
       "Python",
-      "pyRevit"
+      "pyRevit",
+      "Dynamo"
     ],
     "inBook": false,
     "visual": 2,

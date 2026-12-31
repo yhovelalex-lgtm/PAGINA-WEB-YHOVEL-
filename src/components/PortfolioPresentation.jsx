@@ -228,9 +228,11 @@ export default function PortfolioPresentation({ projects, onOpen }) {
                   >
                     {activeProject.video
                       ? 'Ver video y planos'
-                      : activeProject.gallery?.length
-                        ? 'Ver planos con zoom'
-                        : 'Ver caso de estudio'}
+                      : activeProject.url?.startsWith('https://')
+                        ? 'Ver capturas y app'
+                        : activeProject.gallery?.length
+                          ? 'Ver planos con zoom'
+                          : 'Ver caso de estudio'}
                     <ArrowUpRight size={14} />
                   </button>
                 )}

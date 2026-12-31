@@ -162,7 +162,10 @@ export default function ProjectCaseStudy({ project, onClose, onContact }) {
             </section>
           )}
 
-          <ProjectGallery images={project.gallery} />
+          <ProjectGallery
+            images={project.gallery}
+            isDigitalTool={project.category === 'Experiencias digitales'}
+          />
 
           <footer className="cs-footer">
             <span>

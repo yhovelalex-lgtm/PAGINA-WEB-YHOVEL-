@@ -85,6 +85,9 @@ export function validateApps(apps) {
     if (!app.id || ids.has(app.id) || !app.name || !app.description || !safeUrl(app.url)) {
       throw Error('Aplicación inválida o duplicada');
     }
+    if (app.cover && (!safeUrl(app.cover.src, { local: true }) || typeof app.cover.alt !== 'string' || !app.cover.alt.trim())) {
+      throw Error(`Portada inválida en aplicación ${app.id}`);
+    }
     ids.add(app.id);
   }
   return apps;

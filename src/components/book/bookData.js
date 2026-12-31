@@ -522,61 +522,102 @@ export function buildBookData(projects = [], site = {}) {
     });
   }
 
-  // [07] & [08] MODUL-AI & ARQUI-FÁCIL
-  if (modulAi || arquiFacil) {
-    const toolsSpreadIndex = spreads.length;
+  // [07] MODUL-AI · Top 7 Mejores Proyectos AECODE Becarios
+  if (modulAi) {
+    const startIdx = spreads.length;
     const modCode = String(indexEntries.length + 1).padStart(2, '0');
-    if (modulAi) {
-      indexEntries.push({
-        code: modCode,
-        title: modulAi.title,
-        category: 'HERRAMIENTAS BIM / TECH',
-        spreadIndex: toolsSpreadIndex,
-        projectId: modulAi.id,
-      });
-    }
-    const arqCode = String(indexEntries.length + 1).padStart(2, '0');
-    if (arquiFacil) {
-      indexEntries.push({
-        code: arqCode,
-        title: arquiFacil.title,
-        category: 'HERRAMIENTAS BIM / TECH',
-        spreadIndex: toolsSpreadIndex,
-        projectId: arquiFacil.id,
-      });
-    }
+    indexEntries.push({
+      code: modCode,
+      title: 'MODUL-AI',
+      category: '★ TOP 7 · AECODE',
+      spreadIndex: startIdx,
+      projectId: modulAi.id,
+    });
     spreads.push({
-      id: 'herramientas-bim',
-      title: 'MODUL-AI & ARQUI-FÁCIL',
-      projectId: modulAi?.id || arquiFacil?.id,
-      secondaryProjectId: arquiFacil?.id || null,
+      id: 'modul-ai-plataforma',
+      title: 'MODUL-AI · Top 7 AECODE',
+      projectId: modulAi.id,
       left: {
-        kind: 'tool-sheet',
+        kind: 'case-study',
         number: modCode,
-        category: 'HERRAMIENTAS BIM / TECNOLOGÍA',
-        title: modulAi?.title || 'MODUL-AI',
-        year: modulAi?.year || '2026',
-        description: modulAi?.description || 'Exploración de diseño generativo para vivienda modular.',
-        problem: modulAi?.problem || '',
-        result: modulAi?.result || '',
-        tools: modulAi?.tools || ['React', 'Diseño generativo'],
-        url: modulAi?.url || '',
-        diagram: 'modul-ai',
-        projectId: modulAi?.id || null,
+        badge: '★ TOP 7 · CURSO AECODE BECARIOS',
+        category: 'PLATAFORMA GENERATIVA · 2D / 3D',
+        title: 'MODUL-AI',
+        subtitle: 'Estudio web de vivienda modular · modul-ai-theta.vercel.app',
+        meta: [
+          ['RECONOCIMIENTO', 'Top 7 AECODE Becarios'],
+          ['ENTORNO', 'Planta 2D + Modelo 3D'],
+          ['ALTERNATIVAS', 'Equilibrio · Privacidad · Serv.'],
+          ['EXPORTACIÓN', 'SVG · PNG · CSV · JSON'],
+        ],
+        blocks: [
+          ['CÓMO FUNCIONA', 'Define frente, fondo, módulo constructivo y programa para generar tres tipologías editables con circulación adaptable y reserva de ampliación.'],
+          ['DESPIECE Y METRADOS', 'Personaliza celosías plegables y pintura en 3D, activa el despiece axonométrico (0–100 %) y cuantifica muros, puertas y pisos en vivo.'],
+        ],
+        image: findSheet(modulAi, 'vista-dividida-2d-3d') || modulAi.cover,
+        sheetTag: 'MOD-01 · VISTA DIVIDIDA 2D + 3D Y ALTERNATIVAS GENERATIVAS',
+        photoMode: 'contain',
       },
       right: {
-        kind: 'tool-sheet',
+        kind: 'sheets-duo',
+        number: `${modCode} / B`,
+        heading: 'Despiece axonométrico y acabados 3D',
+        lead: 'Exploración del modelo con losa flotante al 45 %, celosías plegables de madera y cuadro automático de metrados conceptuales.',
+        images: [
+          findSheet(modulAi, 'despiece-axonometrico-3d'),
+          findSheet(modulAi, 'perspectiva-3d-acabados'),
+        ].filter(Boolean),
+        footerNote: '4 capturas reales con zoom 4× y enlace directo a la plataforma',
+      },
+    });
+  }
+
+  // [08] ARQUI-FÁCIL · Top 7 Mejores Proyectos AECODE Becarios
+  if (arquiFacil) {
+    const startIdx = spreads.length;
+    const arqCode = String(indexEntries.length + 1).padStart(2, '0');
+    indexEntries.push({
+      code: arqCode,
+      title: 'ARQUI-FÁCIL',
+      category: '★ TOP 7 · AECODE',
+      spreadIndex: startIdx,
+      projectId: arquiFacil.id,
+    });
+    spreads.push({
+      id: 'arqui-facil-plataforma',
+      title: 'ARQUI-FÁCIL · Top 7 AECODE',
+      projectId: arquiFacil.id,
+      left: {
+        kind: 'case-study',
         number: arqCode,
-        category: 'HERRAMIENTAS BIM / TECNOLOGÍA',
-        title: arquiFacil?.title || 'ARQUI-FÁCIL',
-        year: arquiFacil?.year || '2026',
-        description: arquiFacil?.description || 'Herramienta para programa arquitectónico y relaciones funcionales.',
-        problem: arquiFacil?.problem || '',
-        result: arquiFacil?.result || '',
-        tools: arquiFacil?.tools || ['React', 'Programación arquitectónica'],
-        url: arquiFacil?.url || '',
-        diagram: 'arqui-facil',
-        projectId: arquiFacil?.id || null,
+        badge: '★ TOP 7 · CURSO AECODE BECARIOS',
+        category: 'PROGRAMACIÓN ARQUITECTÓNICA · WEB',
+        title: 'ARQUI-FÁCIL',
+        subtitle: 'Del programa a la forma en 6 módulos conectados',
+        meta: [
+          ['RECONOCIMIENTO', 'Top 7 AECODE Becarios'],
+          ['FLUJO', '06 Módulos sincronizados'],
+          ['DIAGRAMAS', 'Matriz · Metaball · Recorridos'],
+          ['SALIDA', 'Láminas A4/A3/A2 · PDF 300 ppp'],
+        ],
+        blocks: [
+          ['CÓMO FUNCIONA', 'Importa desde Excel o estructura recintos por macrozonas; pondera vínculos directos e indirectos en una matriz triangular interactiva.'],
+          ['TOPOLOGÍA Y LÁMINAS', 'Simula burbujas con fusión orgánica Metaball, traza relaciones ortogonales con recorridos, genera esquemas en planta y exporta láminas PDF.'],
+        ],
+        image: findSheet(arquiFacil, 'topologia-metaball') || arquiFacil.cover,
+        sheetTag: 'AF-03 · TOPOLOGÍA METABALL POR MACROZONAS FUNCIONALES',
+        photoMode: 'contain',
+      },
+      right: {
+        kind: 'sheets-duo',
+        number: `${arqCode} / B`,
+        heading: 'Matriz Bauhaus y diagrama de recorridos',
+        lead: 'Transición directa desde la matriz de ponderación con sumatoria Σ hacia el diagrama ortogonal con circulaciones y láminas A3.',
+        images: [
+          findSheet(arquiFacil, 'matriz-funcional-bauhaus'),
+          findSheet(arquiFacil, 'diagrama-relaciones-recorridos'),
+        ].filter(Boolean),
+        footerNote: '6 módulos capturados en vivo con zoom 4× y acceso directo',
       },
     });
   }

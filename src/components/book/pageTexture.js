@@ -528,7 +528,7 @@ export async function renderPageCanvas(pageSpec, side, pageNumber, hoveredIndex 
       ctx.font = `600 27px ${SANS}`;
       ctx.fillText(entry.title, pad + 78, y + 9);
 
-      const isAward = entry.category?.includes('1ER LUGAR');
+      const isAward = entry.category?.includes('1ER LUGAR') || entry.category?.includes('TOP 7');
       ctx.fillStyle = isAward ? ACCENT : INK_MUTED;
       ctx.font = `600 15.5px ${MONO}`;
       ctx.textAlign = 'right';
@@ -608,7 +608,8 @@ export async function renderPageCanvas(pageSpec, side, pageNumber, hoveredIndex 
 
     let curY = 104;
     if (pageSpec.badge) {
-      curY += drawBadgePill(ctx, pageSpec.badge, pad, curY, !pageSpec.badge.includes('1ER LUGAR'));
+      const isHighlight = pageSpec.badge.includes('1ER LUGAR') || pageSpec.badge.includes('TOP 7');
+      curY += drawBadgePill(ctx, pageSpec.badge, pad, curY, !isHighlight);
     }
 
     ctx.fillStyle = INK;
