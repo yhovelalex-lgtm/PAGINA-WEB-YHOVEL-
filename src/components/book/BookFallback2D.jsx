@@ -107,10 +107,28 @@ function PageContent({ spec, side, pageNum, onJump, onOpenProject, projects }) {
     );
   }
 
+  if (spec.kind === 'visual-bleed') {
+    return (
+      <div className={`lb-2d-page lb-2d-${side}`}>
+        <div className="lb-2d-run"><span>[{spec.number}] {spec.category}</span><span>LÁMINA PRINCIPAL</span></div>
+        {spec.badge && <span className="lb-2d-badge">{spec.badge}</span>}
+        <h3 className="lb-2d-h2">{spec.title}</h3>
+        {spec.image && (
+          <figure className={`lb-2d-sheet lb-2d-bleed ${spec.photoMode === 'cover' ? 'cover' : ''}`}>
+            <img src={spec.image.src} alt={spec.image.alt} loading="lazy" decoding="async" />
+          </figure>
+        )}
+        <p className="lb-2d-copy">{spec.caption}</p>
+        <div className="lb-2d-foot"><span>{spec.footerNote}</span><span>{pageCode}</span></div>
+      </div>
+    );
+  }
+
   if (spec.kind === 'case-study') {
     return (
       <div className={`lb-2d-page lb-2d-${side}`}>
         <div className="lb-2d-run"><span>[{spec.number}] {spec.category}</span><span>FICHA</span></div>
+        {spec.badge && <span className="lb-2d-badge">{spec.badge}</span>}
         <h3 className="lb-2d-h2">{spec.title}</h3>
         <p className="lb-2d-accent">{spec.subtitle}</p>
         <dl className="lb-2d-meta">
@@ -124,7 +142,7 @@ function PageContent({ spec, side, pageNum, onJump, onOpenProject, projects }) {
           ))}
         </div>
         {spec.image && (
-          <figure className="lb-2d-sheet">
+          <figure className={`lb-2d-sheet ${spec.photoMode === 'cover' ? 'cover' : ''}`}>
             <img src={spec.image.src} alt={spec.image.alt} loading="lazy" decoding="async" />
             <figcaption>{spec.sheetTag}</figcaption>
           </figure>

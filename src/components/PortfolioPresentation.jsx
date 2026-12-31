@@ -170,7 +170,7 @@ export default function PortfolioPresentation({ projects, onOpen }) {
                     className="lb-btn-ghost"
                     onClick={() => onOpen(projects[0])}
                   >
-                    Caso ANKA · Planos <ArrowUpRight size={15} />
+                    {projects[0].id === 'choquequirao-saruykuy' ? 'Choquequirao · Láminas' : 'Ver destacado'} <ArrowUpRight size={15} />
                   </button>
                 )}
               </div>
@@ -226,7 +226,11 @@ export default function PortfolioPresentation({ projects, onOpen }) {
                     className="lb-hud-btn accent"
                     onClick={() => openProjectCase(activeProject)}
                   >
-                    {activeProject.gallery?.length ? 'Ver planos con zoom' : 'Ver caso de estudio'}
+                    {activeProject.video
+                      ? 'Ver video y planos'
+                      : activeProject.gallery?.length
+                        ? 'Ver planos con zoom'
+                        : 'Ver caso de estudio'}
                     <ArrowUpRight size={14} />
                   </button>
                 )}
