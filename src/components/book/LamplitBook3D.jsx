@@ -877,6 +877,7 @@ export default function LamplitBook3D({
     // Main animation loop
     let rafId = 0;
     let lastTime = performance.now();
+    const mountTime = performance.now();
 
     function animate(now = performance.now()) {
       rafId = requestAnimationFrame(animate);
@@ -887,11 +888,11 @@ export default function LamplitBook3D({
 
       const isReader = st.mode === 'reader';
 
-      // Deterministic smooth cover opening (0 -> 1 in ~0.68s with cubic ease-out)
+      // Wall-clock driven cover opening (0 -> 1 in 700ms regardless of GPU/software FPS)
       if (isReader) {
-        st.coverOpen = Math.min(1, st.coverOpen + dt * 1.48);
+        st.coverOpen = Math.min(1, (now - mountTime) / 700);
       } else {
-        st.coverOpen = Math.max(0, st.coverOpen - dt * 1.8);
+        st.coverOpen = 0;
       }
       const easeCover = st.coverOpen >= 0.999 ? 1 : 1 - Math.pow(1 - st.coverOpen, 3);
 

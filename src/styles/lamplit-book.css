@@ -740,20 +740,33 @@ body:has(.lb-dialog[open]) {
 
 @media (max-width: 860px) {
   .lb-stage-shell {
-    min-height: 460px;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .lb-preview-layer {
+    position: relative;
+    order: 2;
+    min-height: 290px;
   }
   .lb-launch-overlay {
+    order: 1;
     max-width: none;
-    background: linear-gradient(180deg, rgba(6, 7, 8, 0.88) 0%, rgba(6, 7, 8, 0.7) 58%, rgba(6, 7, 8, 0.3) 100%);
+    padding: 24px 20px 12px;
+    background: transparent;
+  }
+  .lb-launch-copy {
+    padding: 12px 0 4px;
   }
   .lb-static-desk {
-    align-items: flex-end;
+    position: relative;
+    align-items: center;
     justify-content: center;
-    padding: 20px;
+    padding: 14px 20px 28px;
   }
   .lb-static-book {
-    width: min(240px, 76%);
-    padding: 16px;
+    width: min(250px, 78%);
+    padding: 18px;
   }
   .lb-2d-spread {
     grid-template-columns: 1fr;
@@ -772,8 +785,17 @@ body:has(.lb-dialog[open]) {
 }
 
 @media (max-width: 520px) {
+  .lb-hud-top {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .lb-hud-brand > span:not(.lb-hud-mark),
   .lb-hud-brand small {
     display: none;
+  }
+  .lb-hud-btn {
+    padding: 7px 10px;
+    font-size: 12px;
   }
   .lb-2d-index button {
     grid-template-columns: 38px 1fr;
