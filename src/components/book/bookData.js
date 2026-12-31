@@ -709,7 +709,10 @@ export function buildBookData(projects = [], site = {}) {
         'Concursos de Arquitectura y Diseño Bioclimático',
         'Interfaces Web & Herramientas Digitales',
       ],
+      email: site.email || '',
       github: site.github || 'https://github.com/yhovelalex-lgtm',
+      linkedin: site.linkedin || '',
+      instagram: site.instagram || '',
       note: 'Disponible para prácticas profesionales, oficinas BIM y colaboración en proyectos de arquitectura + tecnología.',
     },
   });

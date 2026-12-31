@@ -841,7 +841,12 @@ export async function renderPageCanvas(pageSpec, side, pageNumber, hoveredIndex 
     ctx.font = `400 22.5px ${BODY}`;
     wrapText(ctx, pageSpec.note || '', pad, curY, contentW, 33, 4);
 
-    drawRunningFooter(ctx, (pageSpec.github || '').replace(/^https?:\/\//, ''), pageLabel);
+    const footerContact = [
+      pageSpec.email,
+      pageSpec.instagram ? '@yhovelalex' : '',
+      (pageSpec.github || '').replace(/^https?:\/\//, ''),
+    ].filter(Boolean).join(' · ');
+    drawRunningFooter(ctx, footerContact || 'PORTAFOLIO VOL. 01', pageLabel);
   }
 
   ctx.restore();

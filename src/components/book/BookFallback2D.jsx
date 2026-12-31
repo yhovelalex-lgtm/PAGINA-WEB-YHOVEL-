@@ -245,11 +245,28 @@ function PageContent({ spec, side, pageNum, onJump, onOpenProject, projects }) {
         {(spec.specialties || []).map(s => <li key={s}>{s}</li>)}
       </ul>
       <p className="lb-2d-copy">{spec.note}</p>
-      {spec.github && (
-        <a className="lb-2d-link" href={spec.github} target="_blank" rel="noreferrer">
-          GitHub · yhovelalex-lgtm <ArrowUpRight size={14} />
-        </a>
-      )}
+      <div className="lb-2d-tags">
+        {spec.email && (
+          <a className="lb-2d-link" href={`mailto:${spec.email}`}>
+            {spec.email} <ArrowUpRight size={14} />
+          </a>
+        )}
+        {spec.linkedin && (
+          <a className="lb-2d-link" href={spec.linkedin} target="_blank" rel="noreferrer">
+            LinkedIn <ArrowUpRight size={14} />
+          </a>
+        )}
+        {spec.instagram && (
+          <a className="lb-2d-link" href={spec.instagram} target="_blank" rel="noreferrer">
+            Instagram · @yhovelalex <ArrowUpRight size={14} />
+          </a>
+        )}
+        {spec.github && (
+          <a className="lb-2d-link" href={spec.github} target="_blank" rel="noreferrer">
+            GitHub <ArrowUpRight size={14} />
+          </a>
+        )}
+      </div>
       <div className="lb-2d-foot"><span>PORTAFOLIO VOL. 01</span><span>{pageCode}</span></div>
     </div>
   );

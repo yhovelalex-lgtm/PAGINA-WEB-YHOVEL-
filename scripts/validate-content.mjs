@@ -14,6 +14,12 @@ try {
   if (site.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(site.email)) {
     throw Error('Email inválido');
   }
+  if (site.linkedin && !safeUrl(site.linkedin)) {
+    throw Error('Enlace de LinkedIn inválido');
+  }
+  if (site.instagram && !safeUrl(site.instagram)) {
+    throw Error('Enlace de Instagram inválido');
+  }
   for (const project of projects) {
     for (const image of [project.cover, ...project.gallery].filter(Boolean)) {
       if (image.src.startsWith('/media/') && !fs.existsSync(path.join('public', image.src))) {
