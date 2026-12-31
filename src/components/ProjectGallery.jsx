@@ -147,9 +147,14 @@ function PlanLightbox({ items, index, onChangeIndex, onClose }) {
   );
 }
 
-export default function ProjectGallery({ images = [] }) {
+export default function ProjectGallery({ images = [], isDigitalTool = false }) {
   const [group, setGroup] = useState('Todas');
   const [lightboxIndex, setLightboxIndex] = useState(-1);
+
+  useEffect(() => {
+    setGroup('Todas');
+    setLightboxIndex(-1);
+  }, [images]);
 
   const groups = useMemo(() => {
     const names = [];
@@ -168,11 +173,15 @@ export default function ProjectGallery({ images = [] }) {
   if (!images.length) return null;
 
   return (
-    <section className="cs-gallery" aria-label="Planos y láminas técnicas">
+    <section className="cs-gallery" aria-label={isDigitalTool ? 'Capturas de la plataforma en funcionamiento' : 'Planos y láminas técnicas'}>
       <div className="cs-gallery-head">
         <div>
-          <span className="cs-eyebrow">PLANOS Y DOCUMENTACIÓN TÉCNICA</span>
-          <h3>Láminas del modelo ({images.length})</h3>
+          <span className="cs-eyebrow">
+            {isDigitalTool ? 'INTERFAZ Y MÓDULOS EN FUNCIONAMIENTO' : 'PLANOS Y DOCUMENTACIÓN TÉCNICA'}
+          </span>
+          <h3>
+            {isDigitalTool ? `Capturas de la plataforma (${images.length})` : `Láminas del modelo (${images.length})`}
+          </h3>
         </div>
         {groups.length > 1 && (
           <div className="cs-filter-tabs" role="tablist" aria-label="Filtrar por especialidad">

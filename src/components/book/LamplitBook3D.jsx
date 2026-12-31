@@ -404,16 +404,30 @@ export default function LamplitBook3D({
     if (spreadIndex !== current) {
       const dir = spreadIndex > current ? 1 : -1;
       const steps = Math.abs(spreadIndex - current);
-      // Cascade through intermediate spreads rapidly when jumping from index
-      for (let s = 1; s <= steps; s++) {
-        const from = current + dir * (s - 1);
-        const to = current + dir * s;
-        st.flipQueue.push({
-          from,
-          to,
-          dir,
-          speed: steps > 1 ? 5.4 : 2.1,
-        });
+      if (steps <= 3) {
+        for (let s = 1; s <= steps; s++) {
+          st.flipQueue.push({
+            from: current + dir * (s - 1),
+            to: current + dir * s,
+            dir,
+            speed: steps > 1 ? 5.6 : 2.1,
+          });
+        }
+      } else {
+        // Tactile riffle-jump: flip 2 intermediate sheets rapidly and land smoothly on destination
+        const mid1 = current + Math.round((spreadIndex - current) * 0.34);
+        const mid2 = current + Math.round((spreadIndex - current) * 0.72);
+        const stops = [current, mid1, mid2, spreadIndex];
+        for (let i = 0; i < stops.length - 1; i++) {
+          if (stops[i] !== stops[i + 1]) {
+            st.flipQueue.push({
+              from: stops[i],
+              to: stops[i + 1],
+              dir,
+              speed: i === stops.length - 2 ? 3.4 : 7.2,
+            });
+          }
+        }
       }
     }
   }, [spreadIndex, mode]);
@@ -716,13 +730,12 @@ export default function LamplitBook3D({
       if (st.displayedSpread !== 0 || st.activeFlip) return -1;
       const entries = st.spreads[0]?.left?.entries || [];
       if (!entries.length) return -1;
-      // localPoint on leftStack: x in [-PW, 0], z in [-PH/2, PH/2]
-      const u = (localPoint.x + PW) / PW; // 0 left edge .. 1 spine
-      const v = (localPoint.z + PH / 2) / PH; // 0 top .. 1 bottom
-      if (u < 0.06 || u > 0.94) return -1;
-      const py = v * PAGE_HEIGHT;
-      const startY = 328;
-      const rowH = Math.min(108, Math.floor(810 / Math.max(entries.length, 1)));
+      const u = (localPoint.x + PW) / PW;
+      const v = (localPoint.z + PH / 2) / PH;
+      if (u < 0.05 || u > 0.95) return -1;
+      const py = v * 1320;
+      const startY = 286;
+      const rowH = Math.min(98, Math.floor(895 / Math.max(entries.length, 1)));
       const idx = Math.floor((py - startY) / rowH);
       if (idx >= 0 && idx < entries.length) return idx;
       return -1;

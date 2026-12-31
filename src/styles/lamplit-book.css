@@ -656,6 +656,16 @@ body:has(.lb-dialog[open]) {
   object-fit: cover;
 }
 
+.lb-2d-bleed {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.lb-2d-bleed img {
+  aspect-ratio: 4 / 3;
+}
+
 .lb-2d-sheet figcaption {
   padding-top: 6px;
   font: 500 11.5px/1.3 'JetBrains Mono', 'IBM Plex Mono', monospace;

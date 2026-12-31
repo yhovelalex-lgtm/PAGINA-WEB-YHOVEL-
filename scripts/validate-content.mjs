@@ -14,6 +14,12 @@ try {
   if (site.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(site.email)) {
     throw Error('Email inválido');
   }
+  if (site.linkedin && !safeUrl(site.linkedin)) {
+    throw Error('Enlace de LinkedIn inválido');
+  }
+  if (site.instagram && !safeUrl(site.instagram)) {
+    throw Error('Enlace de Instagram inválido');
+  }
   for (const project of projects) {
     for (const image of [project.cover, ...project.gallery].filter(Boolean)) {
       if (image.src.startsWith('/media/') && !fs.existsSync(path.join('public', image.src))) {
@@ -22,6 +28,17 @@ try {
       if (image.pdf?.startsWith('/media/') && !fs.existsSync(path.join('public', image.pdf))) {
         throw Error(`Falta el PDF ${image.pdf}`);
       }
+    }
+    if (project.video?.src?.startsWith('/media/') && !fs.existsSync(path.join('public', project.video.src))) {
+      throw Error(`Falta el video ${project.video.src}`);
+    }
+    if (project.video?.poster?.startsWith('/media/') && !fs.existsSync(path.join('public', project.video.poster))) {
+      throw Error(`Falta el póster ${project.video.poster}`);
+    }
+  }
+  for (const app of apps) {
+    if (app.cover?.src?.startsWith('/media/') && !fs.existsSync(path.join('public', app.cover.src))) {
+      throw Error(`Falta la portada de app ${app.cover.src}`);
     }
   }
   console.log(`Contenido válido: ${projects.length} proyectos (${projects.filter(p => p.status === 'published').length} visibles), ${apps.length} aplicaciones.`);

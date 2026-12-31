@@ -107,10 +107,28 @@ function PageContent({ spec, side, pageNum, onJump, onOpenProject, projects }) {
     );
   }
 
+  if (spec.kind === 'visual-bleed') {
+    return (
+      <div className={`lb-2d-page lb-2d-${side}`}>
+        <div className="lb-2d-run"><span>[{spec.number}] {spec.category}</span><span>LÁMINA PRINCIPAL</span></div>
+        {spec.badge && <span className="lb-2d-badge">{spec.badge}</span>}
+        <h3 className="lb-2d-h2">{spec.title}</h3>
+        {spec.image && (
+          <figure className={`lb-2d-sheet lb-2d-bleed ${spec.photoMode === 'cover' ? 'cover' : ''}`}>
+            <img src={spec.image.src} alt={spec.image.alt} loading="lazy" decoding="async" />
+          </figure>
+        )}
+        <p className="lb-2d-copy">{spec.caption}</p>
+        <div className="lb-2d-foot"><span>{spec.footerNote}</span><span>{pageCode}</span></div>
+      </div>
+    );
+  }
+
   if (spec.kind === 'case-study') {
     return (
       <div className={`lb-2d-page lb-2d-${side}`}>
         <div className="lb-2d-run"><span>[{spec.number}] {spec.category}</span><span>FICHA</span></div>
+        {spec.badge && <span className="lb-2d-badge">{spec.badge}</span>}
         <h3 className="lb-2d-h2">{spec.title}</h3>
         <p className="lb-2d-accent">{spec.subtitle}</p>
         <dl className="lb-2d-meta">
@@ -124,7 +142,7 @@ function PageContent({ spec, side, pageNum, onJump, onOpenProject, projects }) {
           ))}
         </div>
         {spec.image && (
-          <figure className="lb-2d-sheet">
+          <figure className={`lb-2d-sheet ${spec.photoMode === 'cover' ? 'cover' : ''}`}>
             <img src={spec.image.src} alt={spec.image.alt} loading="lazy" decoding="async" />
             <figcaption>{spec.sheetTag}</figcaption>
           </figure>
@@ -227,11 +245,28 @@ function PageContent({ spec, side, pageNum, onJump, onOpenProject, projects }) {
         {(spec.specialties || []).map(s => <li key={s}>{s}</li>)}
       </ul>
       <p className="lb-2d-copy">{spec.note}</p>
-      {spec.github && (
-        <a className="lb-2d-link" href={spec.github} target="_blank" rel="noreferrer">
-          GitHub · yhovelalex-lgtm <ArrowUpRight size={14} />
-        </a>
-      )}
+      <div className="lb-2d-tags">
+        {spec.email && (
+          <a className="lb-2d-link" href={`mailto:${spec.email}`}>
+            {spec.email} <ArrowUpRight size={14} />
+          </a>
+        )}
+        {spec.linkedin && (
+          <a className="lb-2d-link" href={spec.linkedin} target="_blank" rel="noreferrer">
+            LinkedIn <ArrowUpRight size={14} />
+          </a>
+        )}
+        {spec.instagram && (
+          <a className="lb-2d-link" href={spec.instagram} target="_blank" rel="noreferrer">
+            Instagram · @yhovelalex <ArrowUpRight size={14} />
+          </a>
+        )}
+        {spec.github && (
+          <a className="lb-2d-link" href={spec.github} target="_blank" rel="noreferrer">
+            GitHub <ArrowUpRight size={14} />
+          </a>
+        )}
+      </div>
       <div className="lb-2d-foot"><span>PORTAFOLIO VOL. 01</span><span>{pageCode}</span></div>
     </div>
   );
